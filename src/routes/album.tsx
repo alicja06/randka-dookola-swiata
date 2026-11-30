@@ -94,7 +94,7 @@ function Album() {
                   }, {})
                 ).map(([country, count]) => ({ country, count }))}
                 onSelect={geo => {
-                  const list = album.data?.memories.filter(m => geoNames[m.country] === geo) ?? [];
+                  const list = album.data?.memories.filter(m => m.country === geo || geoNames[m.country] === geo) ?? [];
                   if (list.length) setGallery(list);
                 }}
               />

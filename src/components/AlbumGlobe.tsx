@@ -4,7 +4,7 @@ import {Maximize2} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import type {CountryFeature} from '@/lib/world-geography';
 
-export function AlbumGlobe({features, visited, onOpen}: {features: CountryFeature[]; visited: Set<string>; onOpen: () => void}) {
+export function AlbumGlobe({features, stateFeatures, visited, visitedStates, onOpen}: {features: CountryFeature[]; stateFeatures: CountryFeature[]; visited: Set<string>; visitedStates: Set<string>; onOpen: () => void}) {
   const host = useRef<HTMLDivElement>(null);
   const start = useRef<{x: number; y: number} | null>(null);
   const [failed, setFailed] = useState(false);
@@ -30,6 +30,11 @@ export function AlbumGlobe({features, visited, onOpen}: {features: CountryFeatur
       features.forEach(country => {
         context.beginPath(); path(country);
         context.fillStyle = visited.has(country.properties.name) ? highlight : land;
+        context.fill(); context.strokeStyle = borders; context.lineWidth = 1.3; context.stroke();
+      });
+      stateFeatures.forEach(state => {
+        context.beginPath(); path(state);
+        context.fillStyle = visitedStates.has(state.properties.name) ? highlight : land;
         context.fill(); context.strokeStyle = borders; context.lineWidth = 1.3; context.stroke();
       });
       const texture = new THREE.CanvasTexture(textureCanvas);
@@ -67,7 +72,7 @@ export function AlbumGlobe({features, visited, onOpen}: {features: CountryFeatur
       };
     }).catch(() => {if (!disposed) setFailed(true);});
     return () => {disposed = true; cleanup();};
-  }, [features, visited]);
+  }, [features, stateFeatures, visited, visitedStates]);
   return <div className="relative mx-auto w-full max-w-2xl">
     <div ref={host} className="album-globe h-[340px] w-full cursor-grab touch-none active:cursor-grabbing sm:h-[400px]"
       onPointerDown={event => {start.current = {x: event.clientX, y: event.clientY};}}
