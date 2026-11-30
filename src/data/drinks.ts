@@ -71,7 +71,7 @@ export const drinks: Record<string, string[]> = {
   "USA – Kalifornia": ["Wino z Napa Valley (Cabernet)", "Kombucha z imbirem", "IPA z West Coast", "Green juice ze szpinakiem i jabłkiem"],
   "USA – Floryda": ["Mojito w stylu Miami", "Cuba libre", "Sok z pomarańczy z Florydy", "Key lime martini"],
   "USA – Hawaje": ["Mai tai", "Piña colada", "Świeży sok z ananasa", "Kona coffee z mlekiem kokosowym"],
-  "USA – Tennessee": ["Jack Daniel's z lodem", "Mint julep", "Sweet tea bourbon", "Moonshine z słoika"],
+  "USA – Tennessee": ["Jack Daniel's z lodem", "Mint julep", "Sweet tea bourbon", "Moonshine ze słoika"],
   "USA – Nevada": ["Klasyczny martini z Vegas", "Whiskey sour", "Las Vegas Lemon Drop", "Bloody Mary na kaca"],
   "USA – Arizona": ["Prickly pear margarita", "Tequila sunrise", "Mezcal z solą", "Arnold Palmer (mrożona herbata + lemoniada)"],
   "USA – Alaska": ["Alaskan Amber ale", "Duck Fart shot (Kahlúa, Baileys, whiskey)", "Hot toddy z whisky", "Glacier Vodka z lodem z lodowca"],
