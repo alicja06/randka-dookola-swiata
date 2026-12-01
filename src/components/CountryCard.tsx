@@ -13,23 +13,13 @@ const sections = [
   { key: "music" as const, label: "Muzyka", icon: Music },
 ];
 
-/** Polish Wikipedia link built from the item name (text before " – " or "(" ). */
-export function wikiUrl(item: string) {
-  const term = item.split(/\s[–-]\s|\(/)[0]!.trim();
-  return `https://pl.wikipedia.org/w/index.php?search=${encodeURIComponent(term)}`;
-}
-
-function ItemList({ items, linked }: { items: string[]; linked?: boolean }) {
+function ItemList({ items }: { items: string[] }) {
   return (
     <ul className="space-y-2">
       {items.map((item, i) => (
         <li key={i} className="text-foreground/85 flex gap-2 leading-relaxed">
           <span aria-hidden className="text-primary mt-1.5 text-xs">◆</span>
-          {linked ? (
-            <a href={wikiUrl(item)} target="_blank" rel="noopener noreferrer" className="underline decoration-primary/40 underline-offset-4 hover:decoration-primary">{item}</a>
-          ) : (
-            <span>{item}</span>
-          )}
+          <span>{item}</span>
         </li>
       ))}
     </ul>
@@ -92,16 +82,16 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
 
       <div className={`grid ${forExport ? "grid-cols-3" : "md:grid-cols-3"} gap-4 mb-4`}>
         <Panel label="Jedzenie" icon={Utensils}>
-          <ItemList items={country.food} linked />
+          <ItemList items={country.food} />
         </Panel>
 
         <Panel label="Desery" icon={IceCream}>
-          <ItemList items={country.desserts} linked />
+          <ItemList items={country.desserts} />
         </Panel>
 
         {countryDrinks && (
           <Panel label="Napoje" icon={Wine}>
-            <ItemList items={countryDrinks} linked />
+            <ItemList items={countryDrinks} />
           </Panel>
         )}
       </div>
@@ -114,7 +104,7 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
 
       {countryFigures && (
         <Panel label="Znane postacie" icon={Users} className="mb-4">
-          <ItemList items={countryFigures} linked />
+          <ItemList items={countryFigures} />
         </Panel>
       )}
 
