@@ -121,7 +121,7 @@ function Album() {
                   onClick={() => setGallery([m])}
                 >
                   {m.photos[0] ? (
-                    <img src={m.photos[0].url} alt={`${m.country} — okładka`} className="aspect-[4/3] w-full object-cover" />
+                    <img src={m.photos[0].thumbUrl} alt={`${m.country} — okładka`} loading="lazy" decoding="async" className="aspect-[4/3] w-full object-cover bg-muted" />
                   ) : (
                     <div className="aspect-[4/3] w-full bg-muted flex items-center justify-center">
                       <Images className="size-10 text-muted-foreground" />
@@ -188,7 +188,7 @@ function Album() {
     </>}
     <Dialog open={!!gallery} onOpenChange={o=>{if(!o){setGallery(null);setFullPhoto(null);}}}><DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto">{gallery && fullPhoto ? <div className="space-y-3"><Button variant="ghost" onClick={()=>setFullPhoto(null)}><ArrowLeft/>Wróć do albumu</Button><img src={fullPhoto} alt="Zdjęcie z randki" className="max-h-[75vh] w-full object-contain"/></div> : gallery && <><DialogHeader><DialogTitle className="text-2xl">{gallery[0].country}</DialogTitle></DialogHeader>
       {gallery.map(m=><div key={m.id} className="space-y-3"><p className="text-sm text-muted-foreground">{new Date(`${m.date_on}T12:00:00`).toLocaleDateString('pl-PL')}{m.rating!==null && <span className="text-primary ml-3">{'★'.repeat(m.rating)}{'☆'.repeat(5-m.rating)}</span>}</p>{m.note && <p className="whitespace-pre-wrap text-sm">{m.note}</p>}
-        {m.photos.length>0 && <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">{m.photos.map((p,i)=><button type="button" key={p.id} onClick={()=>setFullPhoto(p.url)} aria-label={`Powiększ zdjęcie ${i+1}`}><img src={p.url} alt={`${m.country} — zdjęcie ${i+1}`} loading="lazy" className="aspect-square w-full object-cover rounded-md"/></button>)}</div>}</div>)}</>}</DialogContent></Dialog>
+        {m.photos.length>0 && <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">{m.photos.map((p,i)=><button type="button" key={p.id} onClick={()=>setFullPhoto(p.url)} aria-label={`Powiększ zdjęcie ${i+1}`}><img src={p.thumbUrl} alt={`${m.country} — zdjęcie ${i+1}`} loading="lazy" decoding="async" className="aspect-square w-full object-cover rounded-md bg-muted"/></button>)}</div>}</div>)}</>}</DialogContent></Dialog>
     {fullPhoto && !gallery && <div role="dialog" aria-modal="true" aria-label="Zdjęcie z randki" className="fixed inset-0 z-[60] bg-background/95 flex items-center justify-center p-6" onClick={()=>setFullPhoto(null)}><Button autoFocus variant="secondary" size="icon" className="absolute right-5 top-5" aria-label="Zamknij zdjęcie" onClick={()=>setFullPhoto(null)} onKeyDown={e=>{if(e.key==='Escape')setFullPhoto(null);}}><X/></Button><img src={fullPhoto} alt="Zdjęcie z randki" className="max-h-[85vh] max-w-full object-contain"/></div>}
   </div></main>;
 }

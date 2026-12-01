@@ -4,7 +4,7 @@ import {CSS} from '@dnd-kit/utilities';
 import {X} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import type {PhotoItem} from '@/lib/album';
-const src=(i:PhotoItem)=>i.kind==='new'?i.url:i.photo.url;
+const src=(i:PhotoItem)=>i.kind==='new'?i.url:i.photo.thumbUrl;
 function Tile({item,index,onRemove}:{item:PhotoItem;index:number;onRemove:()=>void}) {
   const {attributes,listeners,setNodeRef,transform,transition,isDragging}=useSortable({id:item.key});
   return <div ref={setNodeRef} style={{transform:CSS.Transform.toString(transform),transition}} className={`relative rounded-md overflow-hidden touch-none ${isDragging?'z-10 opacity-80 ring-2 ring-primary':''}`}>
