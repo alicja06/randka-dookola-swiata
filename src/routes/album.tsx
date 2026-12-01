@@ -1,7 +1,7 @@
 import {createFileRoute,Link,useNavigate} from '@tanstack/react-router';
 import {useQuery,useQueryClient} from '@tanstack/react-query';
-import {useState} from 'react';
-import {ArrowLeft,Plus,LogOut,Heart,Copy,RefreshCw,Pencil,Trash2,X,Images} from 'lucide-react';
+import {useEffect,useRef,useState} from 'react';
+import {ArrowLeft,Plus,LogOut,Heart,Copy,RefreshCw,Pencil,Trash2,X,Images,ChevronLeft,ChevronRight} from 'lucide-react';
 import {Button} from '@/components/ui/button';
 import {Input} from '@/components/ui/input';
 import {AlbumAuth} from '@/components/AlbumAuth';
@@ -186,9 +186,28 @@ function Album() {
         </>
       )}
     </>}
-    <Dialog open={!!gallery} onOpenChange={o=>{if(!o){setGallery(null);setFullPhoto(null);}}}><DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto">{gallery && fullPhoto ? <div className="space-y-3"><Button variant="ghost" onClick={()=>setFullPhoto(null)}><ArrowLeft/>Wróć do albumu</Button><img src={fullPhoto} alt="Zdjęcie z randki" className="max-h-[75vh] w-full object-contain"/></div> : gallery && <><DialogHeader><DialogTitle className="text-2xl">{gallery[0].country}</DialogTitle></DialogHeader>
+    <Dialog open={!!gallery} onOpenChange={o=>{if(!o){setGallery(null);setFullPhoto(null);}}}><DialogContent className="max-w-3xl max-h-[90vh] overflow-y-auto">{gallery && fullPhoto ? <div className="space-y-3"><Button variant="ghost" onClick={()=>setFullPhoto(null)}><ArrowLeft/>Wróć do albumu</Button><PhotoViewer urls={gallery.flatMap(m=>m.photos.map(p=>p.url))} current={fullPhoto} onChange={setFullPhoto}/></div> : gallery && <><DialogHeader><DialogTitle className="text-2xl">{gallery[0].country}</DialogTitle></DialogHeader>
       {gallery.map(m=><div key={m.id} className="space-y-3"><p className="text-sm text-muted-foreground">{new Date(`${m.date_on}T12:00:00`).toLocaleDateString('pl-PL')}{m.rating!==null && <span className="text-primary ml-3">{'★'.repeat(m.rating)}{'☆'.repeat(5-m.rating)}</span>}</p>{m.note && <p className="whitespace-pre-wrap text-sm">{m.note}</p>}
         {m.photos.length>0 && <div className="grid grid-cols-2 sm:grid-cols-3 gap-2">{m.photos.map((p,i)=><button type="button" key={p.id} onClick={()=>setFullPhoto(p.url)} aria-label={`Powiększ zdjęcie ${i+1}`}><img src={p.thumbUrl} alt={`${m.country} — zdjęcie ${i+1}`} loading="lazy" decoding="async" className="aspect-square w-full object-cover rounded-md bg-muted"/></button>)}</div>}</div>)}</>}</DialogContent></Dialog>
     {fullPhoto && !gallery && <div role="dialog" aria-modal="true" aria-label="Zdjęcie z randki" className="fixed inset-0 z-[60] bg-background/95 flex items-center justify-center p-6" onClick={()=>setFullPhoto(null)}><Button autoFocus variant="secondary" size="icon" className="absolute right-5 top-5" aria-label="Zamknij zdjęcie" onClick={()=>setFullPhoto(null)} onKeyDown={e=>{if(e.key==='Escape')setFullPhoto(null);}}><X/></Button><img src={fullPhoto} alt="Zdjęcie z randki" className="max-h-[85vh] max-w-full object-contain"/></div>}
   </div></main>;
+}
+function PhotoViewer({urls,current,onChange}:{urls:string[];current:string;onChange:(u:string)=>void}) {
+  const i=Math.max(0,urls.indexOf(current));
+  const go=(d:number)=>{const n=urls[i+d];if(n) onChange(n);};
+  const goRef=useRef(go);goRef.current=go;
+  const startX=useRef<number|null>(null);
+  useEffect(()=>{
+    const h=(e:KeyboardEvent)=>{if(e.key==='ArrowLeft') goRef.current(-1);if(e.key==='ArrowRight') goRef.current(1);};
+    window.addEventListener('keydown',h);return()=>window.removeEventListener('keydown',h);
+  },[]);
+  useEffect(()=>{[urls[i-1],urls[i+1]].forEach(u=>{if(u){const im=new Image();im.src=u;}});},[i,urls]);
+  return <div className="relative select-none" style={{touchAction:'pan-y'}}
+    onTouchStart={e=>{startX.current=e.touches[0]?.clientX ?? null;}}
+    onTouchEnd={e=>{const s=startX.current;const x=e.changedTouches[0]?.clientX;startX.current=null;if(s===null||x===undefined) return;const dx=x-s;if(Math.abs(dx)>50) go(dx<0?1:-1);}}>
+    <img src={current} alt={`Zdjęcie z randki ${i+1} z ${urls.length}`} decoding="async" className="max-h-[75vh] w-full object-contain bg-muted rounded-md"/>
+    {i>0 && <Button variant="secondary" size="icon" className="absolute left-2 top-1/2 -translate-y-1/2" aria-label="Poprzednie zdjęcie" onClick={()=>go(-1)}><ChevronLeft/></Button>}
+    {i<urls.length-1 && <Button variant="secondary" size="icon" className="absolute right-2 top-1/2 -translate-y-1/2" aria-label="Następne zdjęcie" onClick={()=>go(1)}><ChevronRight/></Button>}
+    <p className="text-center text-sm text-muted-foreground mt-2">{i+1} / {urls.length}</p>
+  </div>;
 }

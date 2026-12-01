@@ -18,7 +18,7 @@ export async function loadAlbum() {
   const urls=await signPaths(rows.flatMap(p=>p.thumb_path?[p.path,p.thumb_path]:[p.path]));
   const memories:Memory[]=(data ?? []).map(({memory_photos,...m})=>({...m,photos:[...memory_photos]
     .sort((a,b)=>a.position-b.position || a.created_at.localeCompare(b.created_at))
-    .map(p=>{const url=urls.get(p.path) ?? '';return {...p,url,thumbUrl:(p.thumb_path && urls.get(p.thumb_path)) || url};})}));
+    .map(p=>{const url=urls.get(p.path) ?? '';return {...p,url,thumbUrl:(isFreshThumb(p.thumb_path) && urls.get(p.thumb_path!)) || url};})}));
   void backfillThumbs(memories);
   return {couple,memories,members:count ?? 0};
 }
@@ -40,19 +40,21 @@ async function signPaths(paths:string[]) {
   try{localStorage.setItem(CACHE_KEY,JSON.stringify(fresh));}catch{/* ignore */}
   return out;
 }
+const isFreshThumb=(p:string|null)=>!!p && p.endsWith('_preview.jpg');
 let backfilling=false;
 /** One-time: creates small thumbnails for photos saved before thumbnails existed. */
 async function backfillThumbs(memories:Memory[]) {
   if(backfilling) return;backfilling=true;
   try{
-    for(const p of memories.flatMap(m=>m.photos).filter(p=>!p.thumb_path && p.url)){
+    for(const p of memories.flatMap(m=>m.photos).filter(p=>!isFreshThumb(p.thumb_path) && p.url)){
       try{
         const blob=await (await fetch(p.url)).blob();
-        const thumb=await compress(blob,480,0.75);
-        const path=p.path.replace(/\.[^./]+$/,'')+'_thumb.jpg';
+        const thumb=await compress(blob,1200,0.85);
+        const path=p.path.replace(/\.[^./]+$/,'')+'_preview.jpg';
         const up=await supabase.storage.from('memories').upload(path,thumb,{contentType:'image/jpeg',upsert:true});
         if(up.error) continue;
         await supabase.from('memory_photos').update({thumb_path:path}).eq('id',p.id);
+        if(p.thumb_path) await supabase.storage.from('memories').remove([p.thumb_path]);
       }catch{/* skip */}
     }
   } finally {backfilling=false;}
@@ -80,10 +82,10 @@ export async function saveMemory(coupleId:string,input:{country:string;date_on:s
   const uploaded=new Map<string,string>();const thumbs=new Map<string,string>();
   try {
     await Promise.all(newItems.map(async it=>{
-      const [blob,thumb]=await Promise.all([compress(it.file),compress(it.file,480,0.75)]);
+      const [blob,thumb]=await Promise.all([compress(it.file),compress(it.file,1200,0.85)]);
       const ext=blob.type==='image/jpeg'?'jpg':it.file.type.split('/')[1];
       const base=`${coupleId}/${id}/${crypto.randomUUID()}`;
-      const path=`${base}.${ext}`;const thumbPath=`${base}_thumb.jpg`;
+      const path=`${base}.${ext}`;const thumbPath=`${base}_preview.jpg`;
       const [a,b]=await Promise.all([
         supabase.storage.from('memories').upload(path,blob,{contentType:blob.type||it.file.type}),
         supabase.storage.from('memories').upload(thumbPath,thumb,{contentType:thumb.type||'image/jpeg'}),
