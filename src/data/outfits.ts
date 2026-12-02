@@ -967,20 +967,6 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Hoodie tech-bro, jeansy slim, sneakersy Allbirds",
     ],
   },
-  "USA – Floryda": {
-    woman: [
-      "Kolorowa sukienka mini, sandałki, duże okulary – Miami beach vibe",
-      "Bikini, przezroczysta narzutka, klapki, słomkowy kapelusz",
-      "Neonowy crop top, białe szorty, sneakersy – South Beach noc",
-      "Lekka sukienka maxi w palmy, espadryle na koturnie",
-    ],
-    man: [
-      "Koszula w palmy rozpięta, lniane spodnie, mokasyny bez skarpetek",
-      "Białe lniane szorty, jasna koszula, klapki Havaianas",
-      "Biały lniany garnitur, t-shirt pod marynarką – Miami nights",
-      "Szorty kąpielowe, koszulka bez rękawów, czapka z daszkiem",
-    ],
-  },
   "USA – Hawaje": {
     woman: [
       "Sukienka mini w hibiskusy, girlanda lei, kwiat we włosach",
@@ -1009,34 +995,6 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Skórzana kurtka, t-shirt z Johnnym Cashem, jeansy, buty robocze",
     ],
   },
-  "USA – Nevada": {
-    woman: [
-      "Cekinowa sukienka mini, szpilki, klatch – wieczór w kasynie",
-      "Czarna sukienka koktajlowa, biżuteria z kryształkami, szpilki",
-      "Boho zestaw na Burning Man: frędzle, goggles, kowbojki",
-      "Bikini z cekinów, krótkie szorty, sneakersy – pool party w Vegas",
-    ],
-    man: [
-      "Czarny garnitur, biała koszula, krawat – Sinatra w Vegas",
-      "Welurowa marynarka, czarne spodnie, lakierki – pokerzysta",
-      "Hawajska koszula, krótkie spodenki, klapki – Hangover style",
-      "Czarny t-shirt, skórzana kurtka, jeansy – Burning Man rebel",
-    ],
-  },
-  "USA – Arizona": {
-    woman: [
-      "Sukienka boho midi z frędzlami, sandały gladiatorki, turkusowa biżuteria",
-      "Białe spodnie szerokie, top w stylu navajo, kapelusz, kowbojki",
-      "Dżinsowe szorty, top na ramiączkach, kapelusz, okulary aviator",
-      "Sukienka prairie w pastelowych pustynnych kolorach, sandały",
-    ],
-    man: [
-      "Lniana koszula, krótkie spodenki khaki, trekkingowe sandały",
-      "Western koszula, dżinsy, kowbojki, kapelusz przeciwsłoneczny",
-      "T-shirt z kaktusem, jeansy, glany, czapka z daszkiem",
-      "Lniany garnitur w piaskowym kolorze, koszula bez krawata, mokasyny",
-    ],
-  },
   "USA – Alaska": {
     woman: [
       "Puchowa kurtka parka z futerkiem, śniegowce, czapka z pomponem",
@@ -1049,6 +1007,160 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Puchowa parka, czapka z nausznikami, ciepłe rękawice, śniegowce",
       "Sweter z reniferem, polar, spodnie outdoor, traperki",
       "Wełniana kurtka drwala, t-shirt, dżinsy, ciężkie buty",
+    ],
+  },
+  "USA – Pustynny Southwest": {
+    woman: [
+      "Sukienka boho midi z frędzlami, sandały gladiatorki, turkusowa biżuteria",
+      "Cekinowa sukienka mini i szpilki – wieczór w Vegas",
+      "Dżinsowe szorty, top na ramiączkach, kapelusz, okulary aviator",
+      "Sukienka prairie w pustynnych kolorach, kowbojki",
+    ],
+    man: [
+      "Western koszula, dżinsy, kowbojki, kapelusz",
+      "Czarny garnitur, biała koszula – Sinatra w Vegas",
+      "Lniana koszula, chinosy w kolorze piasku, mokasyny",
+      "T-shirt, jeansy, bandana, buty trekkingowe – wyprawa w kanion",
+    ],
+  },
+  "USA – Głębokie Południe": {
+    woman: [
+      "Lekka sukienka w kwiaty, sandałki, kapelusz z szerokim rondem",
+      "Sukienka sundress w kratkę vichy, espadryle",
+      "Kolorowa sukienka mini i duże okulary – Miami vibe",
+      "Biała lniana bluzka, spódnica midi, perły",
+    ],
+    man: [
+      "Jasny garnitur seersucker w paski, mokasyny",
+      "Koszula w palmy rozpięta, lniane spodnie",
+      "Koszula polo, chinosy, mokasyny bez skarpetek",
+      "Koszula z krótkim rękawem, jeansy, kapelusz panama",
+    ],
+  },
+  "USA – Appalachy i bluegrass": {
+    woman: [
+      "Sukienka koktajlowa i ogromny kapelusz – Kentucky Derby",
+      "Kraciasta koszula, jeansy, kowbojki",
+      "Sukienka w kwiaty, sweter, botki",
+      "Flanelowa koszula, sztruksowe spodnie, traperki",
+    ],
+    man: [
+      "Marynarka w jasnym kolorze, mucha, kapelusz – Derby",
+      "Flanelowa koszula, jeansy, buty robocze",
+      "Kamizelka, koszula z podwiniętymi rękawami, ogrodniczki",
+      "Sweter, chinosy, brązowe buty skórzane",
+    ],
+  },
+  "USA – Nowa Anglia": {
+    woman: [
+      "Gruby sweter w warkocze, jeansy, botki – jesień w Vermont",
+      "Sukienka w paski bretońskie, trampki – styl nadmorski",
+      "Trencz, golf, spódnica w kratę – preppy",
+      "Płaszcz, szalik w kratę, kalosze",
+    ],
+    man: [
+      "Sweter z grubej wełny, chinosy, buty boat shoes",
+      "Flanelowa koszula, kamizelka puchowa, jeansy",
+      "Koszula oxford, marynarka tweedowa – styl z Harvardu",
+      "Kurtka sztormiak, sweter, czapka rybacka",
+    ],
+  },
+  "USA – Chesapeake": {
+    woman: [
+      "Sukienka w paski marynarskie, espadryle",
+      "Białe spodnie, koszula w paski, sandały",
+      "Sukienka letnia i kardigan",
+      "Szorty, bluza z kapturem, trampki – port",
+    ],
+    man: [
+      "Koszula polo, szorty, boat shoes – żeglarz",
+      "Lniana koszula, chinosy, mokasyny",
+      "Bluza z Orioles, jeansy, trampki",
+      "Kurtka żeglarska, t-shirt, krótkie spodenki",
+    ],
+  },
+  "USA – Wielkie Jeziora": {
+    woman: [
+      "Sukienka retro z lat 60. w stylu Motown",
+      "Płaszcz, golf, jeansy, botki – Chicago",
+      "Sukienka midi i skórzana kurtka",
+      "Bluza sportowa, legginsy, sneakersy",
+    ],
+    man: [
+      "Garnitur z wąskim krawatem i kapeluszem – Blues Brothers",
+      "Skórzana kurtka, t-shirt, jeansy – Detroit",
+      "Koszula flanelowa, chinosy, botki",
+      "Bluza Bulls, jeansy, sneakersy",
+    ],
+  },
+  "USA – Górny Midwest": {
+    woman: [
+      "Sweter skandynawski, jeansy, botki",
+      "Flanelowa koszula, kamizelka, czapka beanie",
+      "Sukienka w kratę, rajstopy, botki",
+      "Kurtka puchowa, szalik, śniegowce",
+    ],
+    man: [
+      "Flanelowa koszula, jeansy, buty robocze",
+      "Sweter w norweskie wzory, chinosy",
+      "Kurtka myśliwska w kratę, czapka z nausznikami",
+      "Koszula, kamizelka, spodnie sztruksowe",
+    ],
+  },
+  "USA – Wielkie Równiny": {
+    woman: [
+      "Kraciasta koszula, jeansy, kowbojki",
+      "Sukienka prairie, kapelusz kowbojski",
+      "Jeansowa kurtka, sukienka w kwiaty, botki",
+      "Kamizelka z frędzlami, jeansy, buty western",
+    ],
+    man: [
+      "Western koszula, jeansy, kowbojki, kapelusz",
+      "Flanela, ogrodniczki, buty robocze",
+      "Kurtka jeansowa, t-shirt, kapelusz",
+      "Koszula z perłowymi zatrzaskami, pas z klamrą",
+    ],
+  },
+  "USA – Góry Skaliste": {
+    woman: [
+      "Polar, legginsy, buty trekkingowe",
+      "Sweter, kamizelka puchowa, jeansy",
+      "Flanelowa koszula, kapelusz, botki",
+      "Kurtka narciarska, czapka z pomponem",
+    ],
+    man: [
+      "Flanelowa koszula, jeansy, buty trekkingowe",
+      "Kurtka puchowa, beanie, spodnie outdoor",
+      "Western koszula, kapelusz, kowbojki",
+      "Sweter z wełny, chinosy, buty skórzane",
+    ],
+  },
+  "USA – Pacific Northwest": {
+    woman: [
+      "Flanelowa koszula, jeansy, glany – grunge",
+      "Kurtka przeciwdeszczowa, sweter, kalosze",
+      "Sukienka vintage, kardigan, botki",
+      "Wełniany płaszcz, beanie, szalik",
+    ],
+    man: [
+      "Flanelowa koszula, jeansy z dziurami, Dr. Martens",
+      "Kurtka przeciwdeszczowa, beanie, buty trekkingowe",
+      "Sweter, chinosy, okulary w grubych oprawkach – hipster",
+      "Kamizelka puchowa, koszula, jeansy",
+    ],
+  },
+  "USA – Południowe równiny": {
+    woman: [
+      "Sukienka w kratkę, kowbojki",
+      "Jeansy, flanelowa koszula, botki",
+      "Sukienka sundress, sweterek",
+      "T-shirt z zespołem, jeansowe szorty, trampki",
+    ],
+    man: [
+      "Flanela, jeansy, buty robocze",
+      "Western koszula, kapelusz, kowbojki",
+      "Koszula polo, chinosy",
+      "T-shirt, jeansy, czapka baseballowa",
     ],
   },
   "Portoryko": {

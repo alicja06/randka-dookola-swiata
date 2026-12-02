@@ -23,7 +23,8 @@ export function WorldMap({destinations, onSelect}: {destinations: Destination[];
   const [picker, setPicker] = useState(false);
   const hasStateMemories = destinations.some(item => usStateNames[item.country]);
   const visited = useMemo(() => new Set(destinations.filter(item => !usStateNames[item.country]).map(item => geoNames[item.country]).filter(Boolean)), [destinations]);
-  const visitedStates = useMemo(() => new Set(destinations.map(item => usStateNames[item.country]).filter(Boolean)), [destinations]);
+  const stateOwners = useMemo(() => new Map(destinations.flatMap(item => (usStateNames[item.country] ?? []).map(state => [state, item.country] as const))), [destinations]);
+  const visitedStates = useMemo(() => new Set(stateOwners.keys()), [stateOwners]);
   const sorted = useMemo(() => [...destinations].sort((a, b) => a.country.localeCompare(b.country, 'pl')), [destinations]);
   useEffect(() => {
     let active = true;
@@ -48,7 +49,7 @@ export function WorldMap({destinations, onSelect}: {destinations: Destination[];
             <Button variant="ghost" size="icon" title="Zamknij mapę" aria-label="Zamknij mapę" onClick={() => setOpen(false)}><X/></Button>
           </div>
         </header>
-        {features && <FlatMap features={features} stateFeatures={stateFeatures} visited={visited} visitedStates={visitedStates} selected={selected} onSelect={setSelected}/>}
+        {features && <FlatMap features={features} stateFeatures={stateFeatures} visited={visited} stateOwners={stateOwners} selected={selected} onSelect={setSelected}/>}
         {chosen.length > 0 && <footer className="flex shrink-0 flex-wrap items-center justify-between gap-3 border-t bg-background px-4 pt-4 pb-[max(1rem,env(safe-area-inset-bottom))]" aria-live="polite">
           <div className="min-w-0"><h3 className="text-lg tracking-normal break-words">{chosen.map(item => item.country).join(' · ')}</h3><p className="text-sm text-muted-foreground">Wspomnienia: {chosen.reduce((sum, item) => sum + item.count, 0)}</p></div>
           <Button onClick={() => {if (selected) {setOpen(false); onSelect(selected);}}}>Otwórz wspomnienia<ArrowRight/></Button>
@@ -58,7 +59,7 @@ export function WorldMap({destinations, onSelect}: {destinations: Destination[];
   </>;
 }
 
-function FlatMap({features, stateFeatures, visited, visitedStates, selected, onSelect}: {features: CountryFeature[]; stateFeatures: CountryFeature[]; visited: Set<string>; visitedStates: Set<string>; selected: string | null; onSelect: (geo: string) => void}) {
+function FlatMap({features, stateFeatures, visited, stateOwners, selected, onSelect}: {features: CountryFeature[]; stateFeatures: CountryFeature[]; visited: Set<string>; stateOwners: Map<string, string>; selected: string | null; onSelect: (geo: string) => void}) {
   const host = useRef<HTMLDivElement>(null);
   const [size, setSize] = useState({width: 0, height: 0});
   const path = useMemo(() => geoPath(geoNaturalEarth1().fitExtent([[10, 10], [WIDTH - 10, HEIGHT - 10]], {type: 'FeatureCollection', features})), [features]);
@@ -83,8 +84,7 @@ function FlatMap({features, stateFeatures, visited, visitedStates, selected, onS
                 onClick={active ? () => onSelect(name) : undefined} onKeyDown={active ? event => {if (event.key === 'Enter' || event.key === ' ') {event.preventDefault(); onSelect(name);}} : undefined}><title>{label || name}</title></path>;
             })}
             {stateFeatures.map(state => {
-              const name = state.properties.name; const active = visitedStates.has(name);
-              const label = Object.entries(usStateNames).find(([, stateName]) => stateName === name)?.[0];
+              const name = state.properties.name; const label = stateOwners.get(name); const active = !!label;
               return <path key={state.id ?? name} d={path(state) ?? ''} className={active ? 'map-visited cursor-pointer hover:opacity-80' : 'map-land'} strokeWidth={selected === label ? 2 : 0.6} vectorEffect="non-scaling-stroke"
                 role={active ? 'button' : undefined} tabIndex={active ? 0 : undefined} aria-label={active ? `Wybierz stan: ${label}` : undefined}
                 onClick={active && label ? () => onSelect(label) : undefined} onKeyDown={active && label ? event => {if (event.key === 'Enter' || event.key === ' ') {event.preventDefault(); onSelect(label);}} : undefined}><title>{label || name}</title></path>;
@@ -104,10 +104,11 @@ function FlatMap({features, stateFeatures, visited, visitedStates, selected, onS
 function MapFocus({selected, features, stateFeatures, path, size, fit}: {selected: string | null; features: CountryFeature[]; stateFeatures: CountryFeature[]; path: ReturnType<typeof geoPath>; size: {width: number; height: number}; fit: number}) {
   const {setTransform} = useControls();
   useEffect(() => {
-    const selectedState = usStateNames[selected ?? ''];
-    const region = selectedState
-      ? stateFeatures.find(item => item.properties.name === selectedState)
+    const selectedStates = usStateNames[selected ?? ''];
+    const region = selectedStates
+      ? {type: 'FeatureCollection' as const, features: stateFeatures.filter(item => selectedStates.includes(item.properties.name))}
       : features.find(item => item.properties.name === selected);
+    if (region && 'features' in region && !region.features.length) return;
     if (!region) return;
     const [[left, top], [right, bottom]] = path.bounds(region);
     const [x, y] = path.centroid(region);
