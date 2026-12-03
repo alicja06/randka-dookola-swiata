@@ -13,13 +13,20 @@ const sections = [
   { key: "music" as const, label: "Muzyka", icon: Music },
 ];
 
-function ItemList({ items }: { items: string[] }) {
+function ItemList({ items, linked = false }: { items: string[]; linked?: boolean }) {
   return (
     <ul className="space-y-2">
       {items.map((item, i) => (
         <li key={i} className="text-foreground/85 flex gap-2 leading-relaxed">
           <span aria-hidden className="text-primary mt-1.5 text-xs">◆</span>
-          <span>{item}</span>
+          {linked ? (
+            <a
+              href={`https://pl.wikipedia.org/w/index.php?search=${encodeURIComponent(item.split(" – ")[0] ?? item)}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="underline decoration-primary/40 underline-offset-4 hover:decoration-primary"
+            >{item}</a>
+          ) : <span>{item}</span>}
         </li>
       ))}
     </ul>
@@ -82,16 +89,16 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
 
       <div className={`grid ${forExport ? "grid-cols-3" : "md:grid-cols-3"} gap-4 mb-4`}>
         <Panel label="Jedzenie" icon={Utensils}>
-          <ItemList items={country.food} />
+          <ItemList items={country.food} linked />
         </Panel>
 
         <Panel label="Desery" icon={IceCream}>
-          <ItemList items={country.desserts} />
+          <ItemList items={country.desserts} linked />
         </Panel>
 
         {countryDrinks && (
           <Panel label="Napoje" icon={Wine}>
-            <ItemList items={countryDrinks} />
+            <ItemList items={countryDrinks} linked />
           </Panel>
         )}
       </div>
@@ -104,7 +111,7 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
 
       {countryFigures && (
         <Panel label="Znane postacie" icon={Users} className="mb-4">
-          <ItemList items={countryFigures} />
+          <ItemList items={countryFigures} linked />
         </Panel>
       )}
 

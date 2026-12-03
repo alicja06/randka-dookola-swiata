@@ -981,20 +981,6 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Biały lniany komplet, koszula w palmy, klapki",
     ],
   },
-  "USA – Tennessee": {
-    woman: [
-      "Sukienka prairie z koronką, kowbojki, kapelusz – Nashville chic",
-      "Dżinsowe szorty, kraciasta koszula wiązana, kowbojki",
-      "Sukienka koktajlowa, perły, fascynator – Derby vibe",
-      "Skórzana ramoneska, sukienka mini, kowbojki na obcasie",
-    ],
-    man: [
-      "Kraciasta koszula, jeansy Wrangler, kowbojki, kapelusz stetson",
-      "Koszulka country band, dżinsy, traperki",
-      "Granatowy garnitur, koszula w paski, bolo tie",
-      "Skórzana kurtka, t-shirt z Johnnym Cashem, jeansy, buty robocze",
-    ],
-  },
   "USA – Alaska": {
     woman: [
       "Puchowa kurtka parka z futerkiem, śniegowce, czapka z pomponem",
@@ -1023,33 +1009,13 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "T-shirt, jeansy, bandana, buty trekkingowe – wyprawa w kanion",
     ],
   },
-  "USA – Głębokie Południe": {
-    woman: [
-      "Lekka sukienka w kwiaty, sandałki, kapelusz z szerokim rondem",
-      "Sukienka sundress w kratkę vichy, espadryle",
-      "Kolorowa sukienka mini i duże okulary – Miami vibe",
-      "Biała lniana bluzka, spódnica midi, perły",
-    ],
-    man: [
-      "Jasny garnitur seersucker w paski, mokasyny",
-      "Koszula w palmy rozpięta, lniane spodnie",
-      "Koszula polo, chinosy, mokasyny bez skarpetek",
-      "Koszula z krótkim rękawem, jeansy, kapelusz panama",
-    ],
+  "USA – Deep South": {
+    woman: ["Sukienka w kwiaty, sandały, kapelusz", "Spódnica midi, lniana bluzka, perły", "Sukienka retro, kardigan, baleriny", "Jeansy, koszula w kratkę, botki"],
+    man: ["Jasny garnitur seersucker, koszula, mokasyny", "Polo, chinosy, lekkie buty", "Koszula z krótkim rękawem, jeansy", "Kamizelka, koszula, spodnie materiałowe"],
   },
   "USA – Appalachy i bluegrass": {
-    woman: [
-      "Sukienka koktajlowa i ogromny kapelusz – Kentucky Derby",
-      "Kraciasta koszula, jeansy, kowbojki",
-      "Sukienka w kwiaty, sweter, botki",
-      "Flanelowa koszula, sztruksowe spodnie, traperki",
-    ],
-    man: [
-      "Marynarka w jasnym kolorze, mucha, kapelusz – Derby",
-      "Flanelowa koszula, jeansy, buty robocze",
-      "Kamizelka, koszula z podwiniętymi rękawami, ogrodniczki",
-      "Sweter, chinosy, brązowe buty skórzane",
-    ],
+    woman: ["Sukienka koktajlowa, duży kapelusz, baleriny", "Kraciasta koszula, jeansy, kowbojki", "Sukienka w kwiaty, sweter, botki", "Ramoneska, t-shirt country, jeansy"],
+    man: ["Jasna marynarka, mucha, kapelusz", "Koszula western, jeansy, kowbojki", "Kamizelka, koszula, chinosy", "T-shirt z zespołem, jeansy, buty robocze"],
   },
   "USA – Nowa Anglia": {
     woman: [
@@ -1065,7 +1031,7 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Kurtka sztormiak, sweter, czapka rybacka",
     ],
   },
-  "USA – Chesapeake": {
+  "USA – Zatoka Chesapeake": {
     woman: [
       "Sukienka w paski marynarskie, espadryle",
       "Białe spodnie, koszula w paski, sandały",
@@ -1079,7 +1045,7 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Kurtka żeglarska, t-shirt, krótkie spodenki",
     ],
   },
-  "USA – Wielkie Jeziora": {
+  "USA – Wielkie Jeziora i przemysł": {
     woman: [
       "Sukienka retro z lat 60. w stylu Motown",
       "Płaszcz, golf, jeansy, botki – Chicago",
@@ -1108,32 +1074,12 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
     ],
   },
   "USA – Wielkie Równiny": {
-    woman: [
-      "Kraciasta koszula, jeansy, kowbojki",
-      "Sukienka prairie, kapelusz kowbojski",
-      "Jeansowa kurtka, sukienka w kwiaty, botki",
-      "Kamizelka z frędzlami, jeansy, buty western",
-    ],
-    man: [
-      "Western koszula, jeansy, kowbojki, kapelusz",
-      "Flanela, ogrodniczki, buty robocze",
-      "Kurtka jeansowa, t-shirt, kapelusz",
-      "Koszula z perłowymi zatrzaskami, pas z klamrą",
-    ],
+    woman: ["Kraciasta koszula, jeansy, kowbojki", "Sukienka prairie, kapelusz", "Jeansowa kurtka, kwiecista sukienka, botki", "Sweter, jeansy, buty western"],
+    man: ["Koszula western, jeansy, kowbojki", "Flanela, ogrodniczki, buty robocze", "Kurtka jeansowa, t-shirt, kapelusz", "Koszula, jeansy, pas z klamrą"],
   },
-  "USA – Góry Skaliste": {
-    woman: [
-      "Polar, legginsy, buty trekkingowe",
-      "Sweter, kamizelka puchowa, jeansy",
-      "Flanelowa koszula, kapelusz, botki",
-      "Kurtka narciarska, czapka z pomponem",
-    ],
-    man: [
-      "Flanelowa koszula, jeansy, buty trekkingowe",
-      "Kurtka puchowa, beanie, spodnie outdoor",
-      "Western koszula, kapelusz, kowbojki",
-      "Sweter z wełny, chinosy, buty skórzane",
-    ],
+  "USA – Góry Skaliste i Dziki Zachód": {
+    woman: ["Polar, legginsy, buty trekkingowe", "Sweter, kamizelka puchowa, jeansy", "Flanela, kapelusz, botki", "Kurtka narciarska, spodnie, czapka"],
+    man: ["Flanela, jeansy, buty trekkingowe", "Kurtka puchowa, beanie, spodnie outdoor", "Koszula western, kapelusz, kowbojki", "Sweter, chinosy, buty skórzane"],
   },
   "USA – Pacific Northwest": {
     woman: [
@@ -1149,19 +1095,29 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Kamizelka puchowa, koszula, jeansy",
     ],
   },
-  "USA – Południowe równiny": {
-    woman: [
-      "Sukienka w kratkę, kowbojki",
-      "Jeansy, flanelowa koszula, botki",
-      "Sukienka sundress, sweterek",
-      "T-shirt z zespołem, jeansowe szorty, trampki",
-    ],
-    man: [
-      "Flanela, jeansy, buty robocze",
-      "Western koszula, kapelusz, kowbojki",
-      "Koszula polo, chinosy",
-      "T-shirt, jeansy, czapka baseballowa",
-    ],
+  "USA – Ozarks i Indian Territory": {
+    woman: ["Sukienka w kratkę, kowbojki", "Jeansy, flanelowa koszula, botki", "Sukienka letnia, kardigan, trampki", "T-shirt country, szorty, sneakersy"],
+    man: ["Flanela, jeansy, buty robocze", "Koszula western, kapelusz, kowbojki", "Polo, chinosy, trampki", "T-shirt z zespołem, jeansy, czapka"],
+  },
+  "USA – Mid-Atlantic – miasta i imigranci": {
+    woman: ["Jeansy, biały t-shirt, skórzana kurtka", "Sukienka retro, kardigan, baleriny", "Spódnica midi, golf, botki", "Bluza sportowa, jeansy, sneakersy"],
+    man: ["Jeansy, t-shirt z zespołem, ramoneska", "Koszula, chinosy, mokasyny", "Bluza sportowa, jeansy, sneakersy", "Sweter, koszula oxford, buty skórzane"],
+  },
+  "USA – Karoliny": {
+    woman: ["Lniana sukienka, sandały, słomkowy kapelusz", "Top w paski, szorty, espadryle", "Kwiecista spódnica, biała bluzka, baleriny", "Jeansy, lekka koszula, trampki"],
+    man: ["Lniana koszula, szorty, mokasyny", "Polo, chinosy, boat shoes", "T-shirt, jeansy, trampki", "Jasna marynarka, koszula, lekkie spodnie"],
+  },
+  "USA – Górska Wirginia": {
+    woman: ["Flanela, jeansy, traperki", "Sweter, sztruksowe spodnie, botki", "Sukienka w kwiaty, kardigan, półbuty", "Polar, spodnie outdoor, czapka"],
+    man: ["Flanelowa koszula, jeansy, buty robocze", "Sweter, sztruksowe spodnie, traperki", "Koszula, kamizelka, chinosy", "Polar, spodnie trekkingowe, czapka"],
+  },
+  "USA – Kansas City – BBQ i jazz": {
+    woman: ["Sukienka retro, kolczyki, baleriny", "Jeansy, koszula western, kowbojki", "Spódnica midi, bluzka, marynarka", "T-shirt jazzowy, spodnie, sneakersy"],
+    man: ["Marynarka, koszula, mokasyny", "Koszula western, jeansy, kowbojki", "Kamizelka, koszula, chinosy", "T-shirt jazzowy, jeansy, trampki"],
+  },
+  "USA – Floryda": {
+    woman: ["Kolorowa sukienka, sandały, duże kolczyki", "Lniane spodnie, top, espadryle", "Szorty, koszula w palmy, trampki", "Sukienka maxi, słomkowy kapelusz, klapki"],
+    man: ["Koszula w palmy, szorty, klapki", "Guayabera, lniane spodnie, mokasyny", "T-shirt, szorty, sneakersy", "Lniana koszula, chinosy, sandały"],
   },
   "Portoryko": {
     woman: [

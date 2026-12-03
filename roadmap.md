@@ -11,3 +11,9 @@
 - [x] Replace album map preview with a rotatable globe.
 - [x] Add fullscreen map, touch zoom, country selection and gallery access.
 - [x] Fix country dropdown opacity and verify desktop/mobile album flow on the requesting user's account.
+
+
+# Revised US dates
+- [x] Apply the requested groups with complete date content.
+- [x] Cover all 50 states exactly once and retain historical album destinations.
+- [x] Run regression tests and verify revised destinations in the app on desktop/mobile, including opening historical Tennessee memories from the map.

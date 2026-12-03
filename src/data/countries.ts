@@ -641,15 +641,6 @@ export const countries: Country[] = [
     music: ["Israel Kamakawiwoʻole – Somewhere Over the Rainbow", "Ukulele covers", "Hawaiian slack-key guitar"]
   },
   {
-    name: "USA – Tennessee", region: "Ameryka Północna",
-    traditions: ["Grand Ole Opry w Nashville", "Whiskey tasting w Lynchburgu", "Pielgrzymka do Graceland"],
-    stereotypes: ["Country music w każdym barze", "Wszyscy grają na gitarze", "Bourbon, biscuits i biblia"],
-    food: ["Nashville hot chicken z kiszonymi ogórkami", "Memphis BBQ ribs z suchą marynatą", "Biscuits and gravy na śniadanie", "Country ham z czerwonym sosem"],
-    desserts: ["Banana pudding z wafelkami Nilla", "Stack cake – jabłkowy tort warstwowy", "Moon Pie z marshmallow i czekoladą", "Peach cobbler z lodami waniliowymi"],
-    movies: ["Walk the Line", "Coal Miner's Daughter", "Hustle & Flow"],
-    music: ["Dolly Parton", "Johnny Cash", "Elvis Presley"]
-  },
-  {
     name: "USA – Alaska", region: "Ameryka Północna",
     traditions: ["Iditarod – wyścig psich zaprzęgów", "Łowienie łososia w sezonie", "Polowanie na zorzę polarną"],
     stereotypes: ["Niedźwiedzie na podwórku", "Łoś blokujący drogę", "Mężczyzn więcej niż kobiet"],
@@ -663,27 +654,27 @@ export const countries: Country[] = [
     traditions: ["Zachód słońca nad Wielkim Kanionem lub w Monument Valley", "Albuquerque International Balloon Fiesta", "Wieczór w kasynie na Las Vegas Strip"],
     stereotypes: ["Suchy upał ('but it's a dry heat')", "Kaktusy saguaro i kowboje na każdym rogu", "'What happens in Vegas, stays in Vegas'"],
     food: ["Green chile enchiladas z Nowego Meksyku", "Sonoran hot dog z fasolą i jalapeño", "Chimichanga z kurczakiem (z Tucson)", "Navajo taco na plackach frybread"],
-    desserts: ["Sopaipillas z miodem", "Biscochitos – anyżowe ciasteczka z Nowego Meksyku", "Prickly pear sorbet – lody z opuncji", "Utah scones z masłem miodowym"],
+    desserts: ["Sopaipillas z miodem", "Biscochitos – anyżowe ciasteczka z Nowego Meksyku", "Prickly pear sorbet – lody z opuncji", "Flan z karmelowym sosem"],
     movies: ["Thelma i Louise", "Ocean's Eleven", "Breaking Bad (serial z Albuquerque)"],
     music: ["Stevie Nicks", "The Killers", "Imagine Dragons"]
   },
   {
-    name: "USA – Głębokie Południe", region: "Ameryka Północna",
-    traditions: ["Niedzielny obiad po kościele z całą rodziną", "Fish fry i oyster roast nad wodą", "Spring break i wieczory na Ocean Drive w Miami"],
-    stereotypes: ["'Y'all' i 'bless your heart' co drugie zdanie", "Sweet tea do wszystkiego, nawet w zimie", "'Florida Man' i aligator w każdym jeziorku"],
-    food: ["Smażony kurczak z mac and cheese i collard greens", "Shrimp and grits z Charleston", "Cuban sandwich z Florydy", "Catfish z hushpuppies z Mississippi"],
-    desserts: ["Key lime pie", "Peach cobbler z brzoskwiń z Georgii", "Pecan pie z lodami waniliowymi", "Red velvet cake"],
-    movies: ["Smażone zielone pomidory", "Forrest Gump", "Moonlight"],
-    music: ["Ray Charles", "OutKast", "B.B. King"]
+    name: "USA – Deep South", region: "Ameryka Północna",
+    traditions: ["Rodzinny niedzielny obiad z soul food", "Wieczory bluesowe i śpiew gospel", "Poznawanie historii ruchu praw obywatelskich i dziedzictwa Afroamerykanów"],
+    stereotypes: ["Sweet tea do wszystkiego", "„Y’all” i „bless your heart” w rozmowach", "Gość nigdy nie wychodzi głodny"],
+    food: ["Fried chicken z collard greens", "Cornbread – chleb kukurydziany", "Catfish z hushpuppies", "Smażone zielone pomidory"],
+    desserts: ["Peach cobbler z Georgii", "Pecan pie", "Red velvet cake", "Banana pudding"],
+    movies: ["Selma", "Smażone zielone pomidory", "Ray"],
+    music: ["B.B. King", "Otis Redding", "OutKast"]
   },
   {
     name: "USA – Appalachy i bluegrass", region: "Ameryka Północna",
-    traditions: ["Kentucky Derby – wyścigi konne w kapeluszach", "Wieczorne jam session bluegrass na werandzie", "Szlak bourbonów (Bourbon Trail)"],
-    stereotypes: ["Wszyscy grają na banjo", "Bourbon zamiast wody", "Domek w górach i bimber z lasu (moonshine)"],
-    food: ["Kentucky fried chicken po domowemu", "Hot Brown – zapiekana kanapka z indykiem", "Burgoo – gęsty gulasz mięsny", "Pepperoni rolls z Wirginii Zachodniej"],
-    desserts: ["Derby pie z czekoladą i orzechami", "Bourbon balls – czekoladowe kulki z bourbonem", "Apple stack cake", "Chess pie z Wirginii"],
-    movies: ["Córka górnika (Coal Miner's Daughter)", "Bracie, gdzie jesteś?", "Elegia dla bidoków"],
-    music: ["Bill Monroe", "Chris Stapleton", "Ralph Stanley"]
+    traditions: ["Kentucky Derby i kapelusze na wyścigach konnych", "Bluegrass jam session i Grand Ole Opry w Nashville", "Szlak bourbonów Kentucky i whiskey z Tennessee"],
+    stereotypes: ["Banjo i gitara na każdej werandzie", "Country w każdym barze Nashville", "Każdy ma ulubiony bourbon albo whiskey"],
+    food: ["Nashville hot chicken", "Memphis BBQ ribs", "Hot Brown – zapiekana kanapka z Kentucky", "Burgoo – gęsty gulasz"],
+    desserts: ["Derby pie z czekoladą i orzechami", "Bourbon balls", "Apple stack cake", "Banana pudding"],
+    movies: ["Walk the Line", "Córka górnika", "Hustle & Flow"],
+    music: ["Bill Monroe – bluegrass", "Dolly Parton – country", "B.B. King – blues związany z Memphis"]
   },
   {
     name: "USA – Nowa Anglia", region: "Ameryka Północna",
@@ -695,7 +686,7 @@ export const countries: Country[] = [
     music: ["Aerosmith", "James Taylor", "Boston"]
   },
   {
-    name: "USA – Chesapeake", region: "Ameryka Północna",
+    name: "USA – Zatoka Chesapeake", region: "Ameryka Północna",
     traditions: ["Crab feast – wspólne łuskanie krabów na gazecie", "Żeglowanie po zatoce w Annapolis", "Wakacje w Rehoboth Beach"],
     stereotypes: ["Old Bay na wszystkim, nawet na frytkach", "Fani krabów niebieskich ponad wszystko", "Zakupy w Delaware bez podatku"],
     food: ["Kraby niebieskie z przyprawą Old Bay", "Crab cakes z Baltimore", "Pit beef sandwich", "Scrapple na śniadanie"],
@@ -704,7 +695,7 @@ export const countries: Country[] = [
     music: ["Billie Holiday", "Frank Zappa", "Tori Amos"]
   },
   {
-    name: "USA – Wielkie Jeziora", region: "Ameryka Północna",
+    name: "USA – Wielkie Jeziora i przemysł", region: "Ameryka Północna",
     traditions: ["Wieczór bluesowy w Chicago", "Indianapolis 500 – wyścig samochodowy", "Lato nad brzegiem jeziora Michigan"],
     stereotypes: ["Wietrzne miasto i mroźne zimy", "Deep dish pizza to jedyna słuszna pizza", "Wszyscy kochają samochody z Detroit"],
     food: ["Chicago deep dish pizza", "Chicago-style hot dog (bez keczupu!)", "Coney dog z Detroit", "Cincinnati chili ze spaghetti"],
@@ -723,21 +714,21 @@ export const countries: Country[] = [
   },
   {
     name: "USA – Wielkie Równiny", region: "Ameryka Północna",
-    traditions: ["Rodeo i targi hrabstwa", "Wycieczka pod Mount Rushmore", "Oglądanie burz i zachodów słońca nad prerią"],
-    stereotypes: ["Płasko jak stół aż po horyzont", "Tornada jak w 'Czarnoksiężniku z Oz'", "Kowboje i rancza wszędzie"],
-    food: ["Steak z wołowiny z Nebraski", "Runza – bułka z mięsem i kapustą", "Kansas City-style burnt ends", "Chislic – szaszłyki z Dakoty Południowej"],
-    desserts: ["Kolache czeskie z Nebraski", "Kuchen – niemiecki placek owocowy", "Placek z rabarbarem", "Kansas sunflower cookies"],
-    movies: ["Czarnoksiężnik z Oz", "Tańczący z wilkami", "Nomadland"],
-    music: ["Kansas – Carry On Wayward Son", "Bright Eyes", "Lawrence Welk"]
+    traditions: ["Rodeo i targi farmerskie", "Poznawanie kultur Lakotów, Dakotów i innych ludów Wielkich Równin", "Zachody słońca nad prerią i noc pod gwiazdami"],
+    stereotypes: ["Horyzont nie ma końca", "Ranczo i kowbojski kapelusz w każdej opowieści", "Domowa kuchnia wystarczyłaby dla całego sąsiedztwa"],
+    food: ["Steak z wołowiny z Nebraski", "Runza – bułka z mięsem i kapustą", "Chislic z Dakoty Południowej", "Knoephla soup z Dakoty Północnej"],
+    desserts: ["Kolache z Nebraski", "Kuchen – niemiecki placek owocowy", "Placek z rabarbarem", "Wojapi – sos z owoców leśnych do placków"],
+    movies: ["Tańczący z wilkami", "Nomadland", "Nebraska"],
+    music: ["Bright Eyes", "Lawrence Welk", "Indigenous – blues rock z Dakoty Południowej"]
   },
   {
-    name: "USA – Góry Skaliste", region: "Ameryka Północna",
-    traditions: ["Narty w Aspen lub Vail", "Gejzery i bizony w Yellowstone", "Ognisko w górach i noc pod namiotem"],
-    stereotypes: ["Wszyscy chodzą po górach w polarach", "Rancza i kowboje jak z 'Yellowstone'", "Ziemniaki z Idaho do wszystkiego"],
-    food: ["Rocky Mountain trout – pstrąg z grilla", "Bison burger", "Ziemniaki z Idaho z masłem i ziołami", "Green chili z Kolorado"],
-    desserts: ["Huckleberry pie z Montany", "S'mores przy ognisku", "Idaho Spud – batonik czekoladowo-kokosowy", "Szarlotka górska z cynamonem"],
-    movies: ["Tajemnica Brokeback Mountain", "Rzeka wspomnień", "Lśnienie"],
-    music: ["John Denver – Rocky Mountain High", "The Lumineers", "Chris LeDoux"]
+    name: "USA – Góry Skaliste i Dziki Zachód", region: "Ameryka Północna",
+    traditions: ["Narty w Kolorado i Utah", "Rodeo, rancza i parki narodowe", "Poznawanie historii osadnictwa mormońskiego w Utah"],
+    stereotypes: ["Polar i buty trekkingowe pasują do każdej okazji", "Każdy ma ulubiony szlak górski", "Rancza jak z westernu i ziemniaki z Idaho"],
+    food: ["Pstrąg z grilla", "Bison burger", "Pieczone ziemniaki z Idaho", "Green chili z Kolorado"],
+    desserts: ["Huckleberry pie z Montany", "S’mores", "Idaho Spud – batonik czekoladowo-kokosowy", "Utah scones z masłem miodowym"],
+    movies: ["Tajemnica Brokeback Mountain", "Rzeka wspomnień", "Butch Cassidy i Sundance Kid"],
+    music: ["John Denver", "The Lumineers", "Chris LeDoux"]
   },
   {
     name: "USA – Pacific Northwest", region: "Ameryka Północna",
@@ -749,13 +740,58 @@ export const countries: Country[] = [
     music: ["Nirvana", "Pearl Jam", "Jimi Hendrix"]
   },
   {
-    name: "USA – Południowe równiny", region: "Ameryka Północna",
-    traditions: ["BBQ w Kansas City i St. Louis", "Wycieczka po górach Ozark", "Powwow – zgromadzenia rdzennych Amerykanów w Oklahomie"],
-    stereotypes: ["Wszystko polane sosem BBQ", "Tornada i wiatr na prerii", "Spokojne życie w małych miasteczkach"],
-    food: ["Kansas City BBQ ribs", "Toasted ravioli z St. Louis", "Chicken fried steak z Oklahomy", "Fried pickles z Arkansas"],
-    desserts: ["Gooey butter cake z St. Louis", "Possum pie z Arkansas", "Fried pies z owocami", "Ice cream cone (spopularyzowany w St. Louis)"],
-    movies: ["Do szpiku kości", "Twister", "Mud"],
-    music: ["Johnny Cash – urodzony w Arkansas", "Chuck Berry", "Garth Brooks"]
+    name: "USA – Ozarks i Indian Territory", region: "Ameryka Północna",
+    traditions: ["Wyprawy po górach Ozark", "Country i wspólne barbecue na świeżym powietrzu", "Poznawanie historii Narodów rdzennych i Indian Territory"],
+    stereotypes: ["Country zawsze gra w radiu", "BBQ i smażone przekąski na każdą okazję", "Wiejski rytm życia i opowieści na werandzie"],
+    food: ["Chicken fried steak z Oklahomy", "Fried pickles z Arkansas", "Oklahoma onion burger", "Wędzone żeberka w stylu Ozarks"],
+    desserts: ["Possum pie z Arkansas", "Fried pies z owocami", "Pecan pie", "Blackberry cobbler"],
+    movies: ["Mud", "Twister", "Minari"],
+    music: ["Johnny Cash", "Garth Brooks", "Woody Guthrie"]
+  },
+  {
+    name: "USA – Mid-Atlantic – miasta i imigranci", region: "Ameryka Północna",
+    traditions: ["Wieczór w dinerze z kawą i kanapkami", "Włosko-amerykański niedzielny obiad z rodziną", "Spacer śladami przemysłowej historii Filadelfii i Pittsburgha"],
+    stereotypes: ["Cheesesteak budzi gorące spory o najlepszy lokal", "Diner jest otwarty o każdej porze", "Każda rodzina ma własny przepis na sos do makaronu"],
+    food: ["Philly cheesesteak", "Pork roll, egg and cheese z New Jersey", "Pierogi w stylu Pittsburgha", "Spaghetti z klopsikami po włosko-amerykańsku"],
+    desserts: ["Cannoli", "Shoofly pie z Pensylwanii", "Salt water taffy z Atlantic City", "Italian ice z New Jersey"],
+    movies: ["Rocky", "Clerks – Sprzedawcy", "Rodzina Soprano (serial)"],
+    music: ["Bruce Springsteen", "The Roots", "Bon Jovi"]
+  },
+  {
+    name: "USA – Karoliny", region: "Ameryka Północna",
+    traditions: ["Porównywanie stylów Carolina BBQ", "Spotkania przy kuchni Lowcountry i opowieściach o kulturze Gullah Geechee", "Plażowy piknik i spacer po nadmorskim miasteczku"],
+    stereotypes: ["Sos do BBQ to temat rodzinnych sporów", "Sweet tea zawsze musi być słodka", "Gościnność, weranda i powolny rytm wieczoru"],
+    food: ["Carolina pulled pork z sosem octowym", "Hushpuppies – smażone kulki kukurydziane", "Shrimp and grits", "Hoppin’ John – ryż z fasolą black-eyed peas"],
+    desserts: ["Benne wafers – sezamowe ciasteczka", "Huguenot torte z Charleston", "Sweet potato pie", "Peach cobbler"],
+    movies: ["Pamiętnik", "Bull Durham", "Outer Banks (serial)"],
+    music: ["Nina Simone", "James Taylor", "Darius Rucker"]
+  },
+  {
+    name: "USA – Górska Wirginia", region: "Ameryka Północna",
+    traditions: ["Górskie festiwale old-time i bluegrass", "Opowieści o dziedzictwie górniczym Appalachów", "Wędrówki po Blue Ridge i wspólne gotowanie"],
+    stereotypes: ["Góry widać z każdej werandy", "Banjo i skrzypce to domowy duet", "Rodzinne przepisy przechodzą z pokolenia na pokolenie"],
+    food: ["Pepperoni rolls z Wirginii Zachodniej", "Country ham z Wirginii", "Pinto beans z chlebem kukurydzianym", "Gulasz Brunswick stew"],
+    desserts: ["Chess pie", "Ciasto z jabłkami i cynamonem", "Blackberry cobbler", "Peanut pie z Wirginii"],
+    movies: ["October Sky", "Matewan", "Songcatcher"],
+    music: ["Ralph Stanley", "The Carter Family", "Hazel Dickens"]
+  },
+  {
+    name: "USA – Kansas City – BBQ i jazz", region: "Ameryka Północna",
+    traditions: ["BBQ po obu stronach stanowej granicy Kansas City", "Wieczór jazzowy w historycznej dzielnicy 18th & Vine", "Rodeo i poznawanie historii pogranicza"],
+    stereotypes: ["Sos BBQ jest sprawą honoru", "Burnt ends znikają jako pierwsze", "Jazz najlepiej brzmi późnym wieczorem"],
+    food: ["Kansas City burnt ends", "Kansas City BBQ ribs", "Toasted ravioli z St. Louis", "Z-Man sandwich z wołowiną i serem"],
+    desserts: ["Gooey butter cake ze St. Louis", "Kansas sunflower cookies", "Ciasto z wiśniami", "Lody w waflowym rożku"],
+    movies: ["Kansas City (1996)", "Czarnoksiężnik z Oz", "Spotkamy się w St. Louis"],
+    music: ["Charlie Parker", "Count Basie", "Kansas – Carry On Wayward Son"]
+  },
+  {
+    name: "USA – Floryda", region: "Ameryka Północna",
+    traditions: ["Zachód słońca na Mallory Square w Key West", "Kubańska kawa i domino w Little Havana", "Plażowy wieczór i muzyka w Miami"],
+    stereotypes: ["Palmy, plaże i słońce przez cały rok", "Aligator w każdym jeziorze", "Koszula w tropikalny wzór na każdą okazję"],
+    food: ["Cuban sandwich", "Ropa vieja po kubańsku", "Conch fritters z Florida Keys", "Stone crab claws z sosem musztardowym"],
+    desserts: ["Key lime pie", "Flan kubański", "Guava pastelitos", "Lody kokosowe"],
+    movies: ["Moonlight", "Chef", "The Florida Project"],
+    music: ["Gloria Estefan", "Pitbull", "Jimmy Buffett"]
   },
   {
     name: "Portoryko", region: "Karaiby",
