@@ -1144,5 +1144,221 @@ export const countries: Country[] = [
     movies: ["Przed deszczem", "Honeyland", "Do widzenia jak umrę"],
     music: ["Toše Proeski", "Kaliopi", "Tavče Gravče (bałkański brass)"]
   },
+  {
+    name: "Liechtenstein", region: "Europa Środkowa",
+    traditions: ["Święto narodowe 15 sierpnia z fajerwerkami nad Vaduz", "Alpejskie wyprawy i wspólne śniadanie po wędrówce", "Fasnacht – karnawał z maskami i muzyką"],
+    stereotypes: ["Kraj można przejść pieszo w jeden dzień", "Każdy zna księcia i jego sąsiadów", "Samo życie alpejskie, ser i precyzja"],
+    food: ["Käsknöpfle – kluseczki z alpejskim serem i prażoną cebulą", "Ribel z mąki kukurydzianej z musem jabłkowym", "Rösti z żółtym serem", "Gulasz wołowy z kluskami szpecle"],
+    desserts: ["Strudel jabłkowy z lodami waniliowymi", "Käsekuchen – lekki sernik", "Nusstorte z karmelizowanymi orzechami", "Birnbrot – placek z suszonymi gruszkami i bakaliami"],
+    movies: ["Kinder der Berge (Ludmila)", "Im Wunderland – dokument o Liechtensteinie", "Die andere Hälfte"],
+    music: ["Josef Gabriel Rheinberger", "Alpejskie jodłowanie", "Liechtensteiner Musikanten – muzyka ludowa"]
+  },
+  {
+    name: "Monako", region: "Europa Południowa",
+    traditions: ["Święto Narodowe Księcia z paradą i rodzinnym balem", "Wieczorne passeggiata wzdłuż Port Hercule", "Targowanie warzyw i kwiatów na marché de la Condamine"],
+    stereotypes: ["Wszyscy mieszkają w luksusowych apartamentach", "Grand Prix ogląda się z własnego balkonu", "Kasyno i jachty na każdym kroku"],
+    food: ["Barbagiuan – smażone pierożki z szpinakiem i ricottą", "Stocafi – suszony dorsz duszony z pomidorami i oliwkami", "Fougasse z oliwą, anchovis i serem", "Pissaladière – placek z cebulą i oliwkami"],
+    desserts: ["Gâteau au chocolat du Prince", "Tarte au citron z bezą", "Fruit de saison z syropem lawendowym", "Bugnes – delikatne karnawałowe chruściki"],
+    movies: ["Złodziej w hotelu (To Catch a Thief)", "Grace księżna Monako", "Monte Carlo"],
+    music: ["Léo Ferré", "Orkiestra Filharmonii Monte-Carlo", "Grace Jones – I've Seen That Face Before"]
+  },
+  {
+    name: "San Marino", region: "Europa Południowa",
+    traditions: ["Inwestytura Kapitanów Regentów dwa razy w roku", "Święto św. Maryna 3 września z historyczną paradą", "Średniowieczny turniej kuszników na Cava dei Balestrieri"],
+    stereotypes: ["Najstarsza republika świata i same zamki", "Wszyscy zbierają znaczki i monety", "Małe państwo, wielkie włoskie obiady"],
+    food: ["Torta Tre Monti – waflowe ciasto z trzema warstwami", "Passatelli w bulionie z parmezanem", "Cappelletti z ragù", "Piadina z prosciutto i squacquerone"],
+    desserts: ["Torta Titano z kremem i orzechami", "Bustrengo z jabłkami, figami i kukurydzianą mąką", "Ciambella domowa z cytryną", "Zuppa inglese – warstwowy deser z kremem i biszkoptem"],
+    movies: ["The Last Alchemist", "Scuderia Filibusta", "Tutta la Storia del Treno Bianco Azzurro"],
+    music: ["Valentina Monetta", "Little Tony", "Corpo Bandistico Città di San Marino"]
+  },
+  {
+    name: "Mołdawia", region: "Europa Wschodnia",
+    traditions: ["Mărțișor – czerwono-białe ozdoby na powitanie wiosny", "Weselne hora tańczona w wielkim kole", "Ziua Vinului – święto wina z degustacjami i muzyką"],
+    stereotypes: ["Każda rodzina ma własną piwnicę z winem", "Gościa nie wypuszcza się głodnego", "Wszyscy tańczą horę od dziecka"],
+    food: ["Mămăligă z serem brânză i śmietaną", "Plăcinte z serem, kapustą lub dynią", "Sarmale w liściach kapusty", "Zeamă – zupa z kurczaka i tăiței"],
+    desserts: ["Cozonac z makami i bakaliami", "Papanasi z konfiturą i śmietaną", "Plăcinte cu mere – placuszki z jabłkami", "Alivenci – słodka zapiekanka z mąki kukurydzianej i sera"],
+    movies: ["Carbon", "Nuntă în Basarabia", "La limita de jos a cerului"],
+    music: ["Maria Bieșu", "Eugen Doga – Walc z filmu «Mój luby i czuły zwierz»", "Zdob și Zdub"]
+  },
+  {
+    name: "Kosowo", region: "Europa Południowa",
+    traditions: ["Besa – słowo honoru i gościnność wobec przybysza", "Dita e Verës – święto wiosny z piknikami i bonfire", "Długie rodzinne iftary i bajramskie odwiedziny"],
+    stereotypes: ["Wszyscy piją macchiato godzinami", "Dua Lipa i Rita Ora są traktowane jak rodzina", "Byrek i flija pojawiają się przy każdej okazji"],
+    food: ["Flija – warstwowy placek pieczony z kajmakiem", "Byrek z serem lub mięsem", "Tavë Dheu – mięso duszone w glinianym naczyniu", "Qebapa z ajvarem i cebulą"],
+    desserts: ["Bakllava z orzechami i syropem", "Trilece – ciasto trzy mleka", "Kadaif z orzechami", "Hasude – prosty deser z mąki, masła i syropu"],
+    movies: ["Ule (Hive)", "Vera marzy o morzu", "Shok"],
+    music: ["Dua Lipa", "Rita Ora", "Shota – tradycyjne pieśni i taniec"]
+  },
+  {
+    name: "Andora", region: "Europa Południowa",
+    traditions: ["Festa Major z sardaną tańczoną na placu", "Święto Matki Bożej z Meritxell 8 września", "Zimowe wspólne escudella po dniu w górach"],
+    stereotypes: ["Wszyscy jeżdżą na nartach do pracy", "Zakupy bezcłowe to główny sport narodowy", "Kraj to jeden wielki ośrodek narciarski"],
+    food: ["Escudella i carn d'olla – gęsta zupa z mięsem i warzywami", "Trinxat – ziemniaki z kapustą i boczkiem", "Cargols a la llauna – ślimaki zapiekane z ziołami", "Trucha a la andorrana – pstrąg z szynką i migdałami"],
+    desserts: ["Crema andorrana z cynamonem", "Coca de llardons – placek z maślanymi skwarkami", "Mel i mató – ser z miodem i orzechami", "Braç de gitano z kremem"],
+    movies: ["El fred que crema (The Burning Cold)", "Pròfugs", "Boris Skossyreff, l’estafador que va ser rei"],
+    music: ["Marta Roure", "Anonymous – kataloński rock", "Cobla La Principal de la Bisbal – sardana"]
+  },
+  {
+    name: "Ameryka Środkowa – kultura majańska", region: "Ameryka Środkowa",
+    traditions: ["Opowieści i rzemiosło potomków Majów", "Targi z kukurydzą, fasolą, kakao i owocami", "Garifuna Settlement Day z bębnami i tańcem punta"],
+    stereotypes: ["Pupusas i tamales na każdym rogu", "Wszyscy kibicują piłce nożnej i bejsbolowi", "Tropikalny deszcz przychodzi punktualnie co popołudnie"],
+    food: ["Pupusas z fasolą, serem i curtido", "Baleadas z tortilla, fasolą i serem", "Gallo pinto z jajkiem i smażonym bananem", "Tamales zawijane w liście bananowca"],
+    desserts: ["Tres leches z mlekiem skondensowanym", "Riguas – słodkie placki kukurydziane", "Cassava pudding z kokosem", "Atol de elote – słodki kukurydziany deser na ciepło"],
+    movies: ["Ixcanul", "El camino solo", "La Yuma", "Casa de los babys"],
+    music: ["Rubén Darío – poezja recytowana przy muzyce", "Andy Palacio i muzyka Garifuna", "Los Rabanes i rock Ameryki Środkowej", "Punta z bębnami i maracasami"]
+  },
+  {
+    name: "Małe Antyle – Karaiby anglojęzyczne", region: "Karaiby",
+    traditions: ["Karnawały z kolorowymi kostiumami i ulicznymi paradami", "Wieczory przy bębnach, calypso i opowieściach Anansiego", "Sobotnie targi z przyprawami, kakao i tropikalnymi owocami"],
+    stereotypes: ["Każdy gra w krykieta i domino", "Rum punch leczy wszystkie zmartwienia", "Czas płynie wyłącznie w rytmie island time"],
+    food: ["Oil down – duszone liście dasheen z mlekiem kokosowym", "Green fig and saltfish – zielone banany z solonym dorszem", "Pepperpot z mięsem i kasawą", "Goat water – aromatyczny gulasz kozi"],
+    desserts: ["Sugar cake z kokosa i imbiru", "Cassava pone z kokosem i przyprawami", "Black cake z bakaliami moczonymi w rumie", "Antigua black pineapple z limonką"],
+    movies: ["The Skin", "A Hand Full of Dirt", "Pan! Our Music Odyssey", "Derek Walcott: The Fortunate Traveller"],
+    music: ["The Mighty Sparrow", "David Rudder", "Arrow – Hot Hot Hot", "Kassav' i zouk"]
+  },
+  {
+    name: "Trynidad i Tobago", region: "Karaiby",
+    traditions: ["Karnawał w Port of Spain z mas i soca", "Hosay – procesje z kolorowymi tadjah", "Steelband yards – wieczorne próby na steelpanach"],
+    stereotypes: ["Wszystko ma wersję z pepper sauce", "Karnawał trwa w głowach cały rok", "Każdy potrafi zatańczyć wine do soca"],
+    food: ["Doubles z ciecierzycą i chutneyem", "Roti z curry z kurczaka lub channa", "Bake and shark z sałatkami i sosami", "Callaloo z dasheen, okrą i mlekiem kokosowym"],
+    desserts: ["Pone z manioku, dyni i kokosa", "Kurma – smażone ciasteczka w imbiorowym syropie", "Barfi z mleka w proszku i kardamonem", "Bene cake z sezamu i paneli"],
+    movies: ["Bazodee", "Play the Devil", "The Cutlass"],
+    music: ["Mighty Sparrow", "Machel Montano", "David Rudder", "Steelpan – Phase II Pan Groove"]
+  },
+  {
+    name: "Bahamy", region: "Karaiby",
+    traditions: ["Junkanoo z kostiumami, gwizdkami i bębnami goombay", "Rake 'n' scrape przy piłach, bębnach i harmonijkach", "Rodzinne regaty i święto poławów conch"],
+    stereotypes: ["Conch podaje się na śniadanie, obiad i kolację", "Każdy dzień wygląda jak pocztówka", "Wszyscy pływają łodzią lepiej niż jeżdżą autem"],
+    food: ["Cracked conch z frytkami i sauce", "Conch salad z limonką, papryką i cebulą", "Peas and rice z boczkiem i ziołami", "Bahamian rock lobster z masłem czosnkowym"],
+    desserts: ["Guava duff z sosem rumowym", "Bahamian rum cake", "Coconut tart", "Benne cake z sezamu"],
+    movies: ["Children of God", "Cargo", "Thunderball – sceny na Bahamach"],
+    music: ["The Beginning of the End – Funky Nassau", "Baha Men", "Junkanoo – bębny goombay i cowbells"]
+  },
+  {
+    name: "Gujany", region: "Ameryka Południowa",
+    traditions: ["Mashramani – kolorowe obchody republiki Gujany", "Phagwah i Diwali z kolorami, światełkami i słodyczami", "Surinaamse avondvierdaagse i rodzinne spotkania przy muzyce kaseko"],
+    stereotypes: ["W jednym zdaniu mieszają się trzy języki", "Roti, curry i ryż pasują do każdej pory", "Krykiet i domino to narodowe rytuały"],
+    food: ["Pepperpot z kasarepem i mięsem", "Cook-up rice z fasolą, kokosem i kurczakiem", "Roti z curry ziemniaczano-ciecierzycowym", "Pom – surinamska zapiekanka z kurczakiem i taro"],
+    desserts: ["Sawine – mleczny deser z wermiszelu i przypraw", "Black cake z rumem i bakaliami", "Cassava pone z kokosem", "Boyo – surinamskie ciasto z rodzynkami i kokosem"],
+    movies: ["Wan Pipel", "The Price of Sugar", "Guiana 1838"],
+    music: ["Eddy Grant", "Kaseko z Surinamu", "Lieve Hugo – król kaseko", "Chutney-soca"]
+  },
+  {
+    name: "Państwa Zatoki Perskiej", region: "Bliski Wschód",
+    traditions: ["Majlis – wspólna kawa, daktyle i rozmowy przy niskich stolikach", "Dhow i nurkowanie po perły jako morskie dziedzictwo", "Iftar w Ramadan i odwiedziny podczas Eid"],
+    stereotypes: ["Karak chai pije się przy każdej okazji", "Pustynne safari kończy się w futurystycznym centrum", "Gościnność zaczyna się od trzeciej filiżanki kawy"],
+    food: ["Machboos – ryż z mięsem i suszoną limonką loomi", "Harees – duszona pszenica z mięsem", "Balaleet – słodki wermiszel z omletem", "Gabout – kluski nadziewane mięsem w sosie"],
+    desserts: ["Luqaimat – smażone kulki w syropie daktylowym", "Khanfaroosh – pikantno-słodkie babeczki z kardamonem", "Halwa bahrajńska z szafranem i orzechami", "Umm Ali z pistacjami"],
+    movies: ["A Bahraini Tale", "The Barrier", "The Workers Cup"],
+    music: ["Mohammed Al-Bakri", "Fidjeri – pieśni nurków po perły", "Ahmed Al-Jumairi"]
+  },
+  {
+    name: "Azja Centralna – kultury turkijskie", region: "Azja Centralna",
+    traditions: ["Jurta jako gościnny dom i symbol rodziny", "Kok-boru i wyścigi konne na stepie", "Recytowanie eposu Manas i muzyka na komuzie"],
+    stereotypes: ["Wszyscy urodzili się w siodle", "Kumis i beshbarmak pojawiają się przy każdej wizycie", "Jurta stoi na każdej łące"],
+    food: ["Beshbarmak z cebulą i bulionem", "Kuurdak – smażone mięso z ziemniakami i cebulą", "Plov z jagnięciną i żółtą marchewką", "Manty na parze z jogurtem"],
+    desserts: ["Boorsok – smażone poduszeczki z miodem", "Chak-chak z syropem miodowym", "Talkan z masłem i miodem", "Halwa sezamowa"],
+    movies: ["Beshkempir – adoptowany syn", "Kurmanjan Datka: królowa gór", "Ayna"],
+    music: ["Chingiz Aitmatov – opowieści przy komuzie", "Magtymguly – pieśni poetyckie", "Nurlanbek Nyshanov"]
+  },
+  {
+    name: "Tadżykistan", region: "Azja Centralna",
+    traditions: ["Nauruz z sumanakiem gotowanym przez całą noc", "Chaihona – długie rozmowy przy zielonej herbacie", "Gościnność z chlebem non i owocami na dastarchan"],
+    stereotypes: ["Herbata bez końca i pełny stół po pięciu minutach", "Wszyscy znają Rudakiego na pamięć", "Pamir to temat każdej rozmowy o podróżach"],
+    food: ["Oshi palav – tadżycki płow z mięsem i marchewką", "Qurutob z chlebem fatir, jogurtem i warzywami", "Shurbo – gęsta zupa z mięsem i ciecierzycą", "Sambusa z mięsem lub dynią"],
+    desserts: ["Nishallo – puszysty deser z białek i syropu", "Chak-chak z miodem", "Halvoitar z mąki, miodu i orzechów", "Suszone morele z orzechami włoskimi"],
+    movies: ["The Teacher", "Sin (Muqaddas)", "Babai"],
+    music: ["Shashmaqam", "Manizha", "Daler Nazarov"]
+  },
+  {
+    name: "Azerbejdżan", region: "Bliski Wschód",
+    traditions: ["Herbata w gruszkowych szklankach armudu z konfiturami", "Novruz z skaczaniem nad ogniem i sadzeniem sameni", "Mugham – improwizowane wieczory poezji i muzyki"],
+    stereotypes: ["Herbatę podaje się zawsze, nawet przed pytaniem", "Dywan ma swoje miejsce w każdym domu", "Baku to jednocześnie pustynia, ogień i wieżowce"],
+    food: ["Plov z jagnięciną, szafranem i suszonymi owocami", "Qutab z ziołami lub mięsem", "Dolma w liściach winogron", "Dushbara – drobne pierożki w bulionie"],
+    desserts: ["Pakhlava z miodem i orzechami", "Shekerbura z nadzieniem migdałowym", "Badambura z cukrem i kardamonem", "Firni – pudding ryżowy z szafranem"],
+    movies: ["Ali and Nino", "Pomegranate Orchard", "The Scoundrel"],
+    music: ["Alim Qasimov", "Uzeyir Hajibeyov", "Rashid Behbudov"]
+  },
+  {
+    name: "Irak", region: "Bliski Wschód",
+    traditions: ["Chai estikan – mocna herbata w małych szklankach", "Mudhif i majlis jako miejsca gościnności i rozmów", "Nowruz z piknikami, muzyką i wiosennymi potrawami"],
+    stereotypes: ["Każda potrawa ma lepszą wersję u babci", "Daktyle i herbata kończą każdą rozmowę", "Wszyscy grają w domino do późna"],
+    food: ["Masgouf – ryba grillowana nad ogniem", "Quzi – ryż z jagnięciną, migdałami i rodzynkami", "Kubba – kluski z burgulu z mięsem", "Tashreeb – chleb nasączony gulaszem"],
+    desserts: ["Kleicha z daktylami i kardamonem", "Zalabia w syropie", "Baklava iracka z pistacjami", "Halawa z sezamu i pistacjami"],
+    movies: ["Syn Babilonu", "Bekas", "In the Sands of Babylon"],
+    music: ["Munir Bashir", "Kadim Al Sahir", "Ilham Al-Madfai"]
+  },
+  {
+    name: "Jemen", region: "Bliski Wschód",
+    traditions: ["Qishr – napar z łusek kawowych z imbirem", "Souq w starej Sanie z kadzidłem, miodem i srebrnym rzemiosłem", "Mafraj – wieczorny salon rozmów i gościnności"],
+    stereotypes: ["Najlepsza kawa i miód na świecie", "Każdy dom w Sanie wygląda jak piernikowy pałac", "Dżambija to część codziennego stroju"],
+    food: ["Saltah – gęsty gulasz z hulbą i zhug", "Mandi z jagnięciną i ryżem", "Fahsah z mięsem i soczewicą", "Bint al-sahn z miodem i masłem"],
+    desserts: ["Bint al-sahn z miodem jako słodka wersja", "Basbousa z kokosem", "Kunafa z serem", "Daktyle z sezamem i orzechami"],
+    movies: ["10 Days Before the Wedding", "The Burdened", "Karama Has No Walls"],
+    music: ["Abu Bakr Salem", "Balqees", "Ayoub Tarish Absi"]
+  },
+  {
+        name: "Oman", region: "Bliski Wschód",
+    traditions: ["Kahwa z daktylami i wodą różaną na powitanie", "Dhow i tradycja żeglugi oraz szkutnictwa w Sur", "Kadzidło frankincense i perfumowanie domu przed przyjściem gości"],
+    stereotypes: ["Wszyscy noszą eleganckie dishdasha i kummę", "Khanjar to codzienny dodatek do stroju", "Pustynia, wadi i fort w każdym krajobrazie"],
+    food: ["Shuwa – jagnięcina wolno pieczona w ziemnym piecu", "Majboos z kurczakiem i suszoną limonką", "Mashuai – ryba z ryżem i cytrynowym sosem", "Harees z mięsem i masłem"],
+    desserts: ["Halwa omańska z kardamonem, szafranem i orzechami", "Luqaimat z syropem daktylowym", "Kak Oman – kruche ciasteczka z kardamonem", "Daktyle nadziewane migdałami"],
+    movies: ["Al-Boom", "Aseel", "Operation Oman"],
+    music: ["Salim Rashid Suri", "Shadia Mansour", "Al-Bar’a – tradycyjny taniec i muzyka"]
+  },
+  {
+    name: "Syria", region: "Bliski Wschód",
+    traditions: ["Hammam i długie wieczory w damasceńskich kawiarniach", "Qahwa z kardamonem i backgammon", "Nowruz i wiosenne pikniki z muzyką dabke"],
+    stereotypes: ["Kibbeh przygotowuje się w kilkudziesięciu wersjach", "Gość zostaje na kolację, nawet jeśli przyszedł na chwilę", "Wszyscy tańczą dabke na weselu"],
+    food: ["Kibbeh z burgulu i mięsem", "Shish taouk z czosnkowym toumem", "Fattet hummus z ciecierzycą, jogurtem i chlebem", "Yalanji – nadziewane liście winogron"],
+    desserts: ["Halawet el-jibn z kremem i pistacjami", "Ma'amoul z daktylami", "Muhallabia z wodą różaną", "Barazek z sezamem i pistacjami"],
+    movies: ["For Sama", "The Day I Lost My Shadow", "Długa podróż"],
+    music        : ["Fairuz", "Omar Souleyman", "Sabah Fakhri"]
+  },
+  {
+    name: "Bhutan", region: "Azja Południowa",
+    traditions: ["Tsechu – festiwale masek i tańców w dzongach", "Łucznictwo jako narodowy sport z wspólnym śpiewem", "Chodzenie w gho i kira podczas oficjalnych spotkań"],
+    stereotypes: ["Szczęście Narodowe Brutto zamiast wyścigu gospodarczego", "Chili jest warzywem, nie przyprawą", "Każdy potrafi strzelać z łuku"],
+    food: ["Ema datshi – chili duszone z serem", "Kewa datshi – ziemniaki z serem", "Phaksha paa – wieprzowina z chili i rzepą", "Momos z warzywami lub mięsem"],
+    desserts: ["Khabzey – kruche smażone ciasteczka", "Suja z małym słodkim ciastkiem", "Puta – kluski z gryki z miodem", "Bhutański ryż czerwony z mlekiem i miodem"],
+    movies: ["Lunana: Jak w klasie", "The Cup", "Travellers and Magicians"],
+    music: ["Jigme Drukpa", "Rigsar – współczesne piosenki bhutańskie", "Dramyin – tradycyjna lutnia"]
+  },
+  {
+    name: "Brunei", region: "Azja Południowo-Wschodnia",
+    traditions: ["Hari Raya z open house i odwiedzinami rodziny", "Doa arwah i wspólne czytanie modlitw przy rodzinnych uroczystościach", "Regaty smoczych łodzi i targ Gadong po zmroku"],
+    stereotypes: ["Wszystko jest spokojne, ułożone i bardzo gościnne", "Nasi katok je się o każdej porze", "Największą atrakcją wieczoru jest nocny targ"],
+    food: ["Nasi katok z kurczakiem, ryżem i sambalem", "Ambuyat z sosami i warzywami", "Beef rendang z ryżem", "Kelupis – ryż kleisty w liściach nyirik"],
+    desserts: ["Kuih bahulu – maślane babeczki", "Kuih cincin z cukru palmowego", "Kuih penyaram – smażone placki ryżowe", "Wajid – kleisty ryż z mlekiem kokosowym"],
+    movies: ["Yasmine", "Rina 2", "Akademi"],
+    music: ["Dato' M. Nasir", "Maria Aires", "Adat istiadat – gulintangan i tradycyjne gongi"]
+  },
+  {
+    name: "Mjanma", region: "Azja Południowo-Wschodnia",
+    traditions: ["Thingyan – wodny festiwal nowego roku", "Thanaka na twarzy jako ochrona i codzienny rytuał", "Sataing – wspólne ofiarowywanie jedzenia mnichom"],
+    stereotypes: ["Herbaciarnie są drugim salonem", "Longyi nosi się do wszystkiego", "Lephet i mohinga mogą być każdym posiłkiem"],
+    food: ["Mohinga – zupa rybna z makaronem ryżowym", "Lephet thoke – sałatka z fermentowanych liści herbaty", "Ohn no khao swè – makaron w kokosowym sosie", "Shan noodles z kurczakiem i aromatycznym olejem"],
+    desserts: ["Shwe yin aye – kokosowy deser z agarem i kleistym ryżem", "Mont lone yay paw – ryżowe kulki z cukrem palmowym", "Khao nyin htan – kleisty ryż z kokosem", "Sanwin makin – semolinowe ciasto z kokosem"],
+    movies: ["The Road to Mandalay", "City of Jade", "Golden Kingdom"],
+    music: ["Sai Sai Kham Leng", "Hsaing waing – tradycyjna orkiestra", "Zaw Win Htut"]
+  },
+  {
+    name: "Timor Wschodni", region: "Azja Południowo-Wschodnia",
+    traditions: ["Uma lulik – święte domy i więzi rodzinne", "Tebe dai i likurai – tańce wykonywane w kole", "Tais – ręcznie tkane tkaniny przekazywane przy uroczystościach"],
+    stereotypes: ["Kawa pije się przy każdej rozmowie", "Wszyscy znają się przez rodzinę lub sąsiedztwo", "Tais pasuje do każdego stroju"],
+    food: ["Ikan saboko – ryba w sosie z chili i tamaryndowca", "Batar da'an – kukurydza duszona z dynią i fasolą", "Feijoada timorska z mięsem i warzywami", "Tukir – mięso pieczone w bambusie"],
+    desserts: ["Kue bibingka z mlekiem kokosowym", "Klepon z cukrem palmowym", "Pisang goreng z miodem", "Pudim de coco – kokosowy flan"],
+    movies: ["Balibo", "Wojna Beatriz (Beatriz's War)", "Abdul & José"],
+    music: ["Ego Lemos", "Galaxy Band", "Lian husi Timor – tradycyjne pieśni"]
+  },
+  {
+    name: "Korea Północna", region: "Azja Wschodnia",
+    traditions: ["Arirang – wielkie choreografie i ćwiczenia zbiorowe", "Seollal z sebae, tteokguk i odwiedzinami starszych", "Rytuały pamięci i oficjalne obchody świąt państwowych"],
+    stereotypes: ["Wszystko jest idealnie zsynchronizowane", "Metro wygląda jak podziemny pałac", "Korea jest jedna, choć podzielona od pokoleń"],
+    food: ["Naengmyeon – zimny makaron gryczany", "Pyongyang-style bulgogi z warzywami", "Kimchi z kapusty i rzodkwi", "Tteokguk – zupa z ciastkami ryżowymi"],
+    desserts: ["Yakgwa – miodowe ciasteczka", "Gangjeong z ryżu i sezamu", "Dasik – herbaciane ciasteczka", "Bingsu z fasolą i owocemi"],
+    movies: ["A State of Mind", "Under the Sun", "Comrade Kim Goes Flying"],
+    music: ["Chór i orkiestra Państwowa – pieśni Arirang", "Pochonbo Electronic Ensemble", "Moranbong Band"]
+  },
 ];
 
