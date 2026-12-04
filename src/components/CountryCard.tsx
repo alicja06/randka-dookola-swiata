@@ -3,6 +3,7 @@ import { outfits } from "@/data/outfits";
 import { drinks } from "@/data/drinks";
 import { entertainment } from "@/data/entertainment";
 import { figures } from "@/data/figures";
+import { usStateNames, usStateNamesPl } from "@/data/us-states";
 import { Utensils, Film, Music, Sparkles, Theater, Shirt, Wine, Gamepad2, IceCream, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -13,20 +14,13 @@ const sections = [
   { key: "music" as const, label: "Muzyka", icon: Music },
 ];
 
-function ItemList({ items, linked = false }: { items: string[]; linked?: boolean }) {
+function ItemList({ items }: { items: string[] }) {
   return (
     <ul className="space-y-2">
       {items.map((item, i) => (
         <li key={i} className="text-foreground/85 flex gap-2 leading-relaxed">
           <span aria-hidden className="text-primary mt-1.5 text-xs">◆</span>
-          {linked ? (
-            <a
-              href={`https://pl.wikipedia.org/w/index.php?search=${encodeURIComponent(item.split(" – ")[0] ?? item)}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline decoration-primary/40 underline-offset-4 hover:decoration-primary"
-            >{item}</a>
-          ) : <span>{item}</span>}
+          <span>{item}</span>
         </li>
       ))}
     </ul>
@@ -63,12 +57,19 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
   const countryDrinks = drinks[country.name];
   const countryEntertainment = entertainment[country.name];
   const countryFigures = figures[country.name];
+  const states = usStateNames[country.name];
+  const coveredStates = states && states.length > 1 ? states.map(state => usStateNamesPl[state] ?? state) : null;
 
   return (
     <article className={`${forExport ? "" : "animate-in fade-in slide-in-from-bottom-8 duration-700"}`}>
       <div className="text-center mb-10">
         <h2 className="text-5xl md:text-7xl font-display font-bold text-gold mb-5 leading-tight pb-1">{country.name}</h2>
         <p className="text-muted-foreground italic">{country.region}</p>
+        {coveredStates && (
+          <p className="text-muted-foreground text-sm mt-3 max-w-xl mx-auto">
+            Obejmuje stany: {coveredStates.join(", ")}
+          </p>
+        )}
       </div>
 
       {outfit && (
@@ -89,16 +90,16 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
 
       <div className={`grid ${forExport ? "grid-cols-3" : "md:grid-cols-3"} gap-4 mb-4`}>
         <Panel label="Jedzenie" icon={Utensils}>
-          <ItemList items={country.food} linked />
+          <ItemList items={country.food} />
         </Panel>
 
         <Panel label="Desery" icon={IceCream}>
-          <ItemList items={country.desserts} linked />
+          <ItemList items={country.desserts} />
         </Panel>
 
         {countryDrinks && (
           <Panel label="Napoje" icon={Wine}>
-            <ItemList items={countryDrinks} linked />
+            <ItemList items={countryDrinks} />
           </Panel>
         )}
       </div>
@@ -111,7 +112,7 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
 
       {countryFigures && (
         <Panel label="Znane postacie" icon={Users} className="mb-4">
-          <ItemList items={countryFigures} linked />
+          <ItemList items={countryFigures} />
         </Panel>
       )}
 

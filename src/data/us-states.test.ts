@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {countries} from './countries';
-import {usStateNames} from './us-states';
+import {usStateNames, usStateNamesPl} from './us-states';
 import {loadUsStateGeography} from '../lib/world-geography';
 import {drinks} from './drinks';
 import {entertainment} from './entertainment';
@@ -94,5 +94,25 @@ test('retired dates remain on the map but cannot be drawn', () => {
   for (const [name, states] of Object.entries(historical)) {
     assert.deepEqual(usStateNames[name], states);
     assert.equal(countries.some(country => country.name === name), false);
+  }
+});
+
+test('all 50 states have a Polish label', async () => {
+  const states = await loadUsStateGeography();
+  assert.equal(Object.keys(usStateNamesPl).length, 50);
+  for (const state of states.map(state => state.properties.name)) {
+    assert.ok(usStateNamesPl[state]?.trim(), `missing Polish name for ${state}`);
+  }
+});
+
+test('every US date covering several states names them in Polish', () => {
+  const groups = countries.filter(country => country.name.startsWith('USA – '));
+  assert.ok(groups.length > 0);
+  for (const destination of groups) {
+    const states = usStateNames[destination.name] ?? [];
+    if (states.length < 2) continue;
+    for (const state of states) {
+      assert.ok(usStateNamesPl[state]?.trim(), `missing Polish name for ${state} in ${destination.name}`);
+    }
   }
 });
