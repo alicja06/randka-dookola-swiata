@@ -19,6 +19,6 @@
 - [x] Run regression tests and verify revised destinations in the app on desktop/mobile, including opening historical Tennessee memories from the map.
 
 # World date expansion
-- [ ] Add the requested European, American, Caribbean, Gulf and Asian destinations with complete date content.
-- [ ] Mark every country in a grouped date on the globe/map and list group members on its date card.
-- [ ] Run country-data regression tests and verify drawing plus grouped album mapping.
+- [x] Add the requested European, American, Caribbean, Gulf and Asian destinations with complete date content.
+- [x] Mark every country in a grouped date on the globe/map and list group members on its date card.
+- [x] Run country-data regression tests and verify drawing plus grouped album mapping.

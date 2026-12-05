@@ -4,6 +4,7 @@ import { drinks } from "@/data/drinks";
 import { entertainment } from "@/data/entertainment";
 import { figures } from "@/data/figures";
 import { usStateNames, usStateNamesPl } from "@/data/us-states";
+import { countryGroups } from "@/data/country-groups";
 import { Utensils, Film, Music, Sparkles, Theater, Shirt, Wine, Gamepad2, IceCream, Users } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
@@ -60,6 +61,8 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
   const states = usStateNames[country.name];
   const coveredStates = states && states.length > 1 ? states.map(state => usStateNamesPl[state] ?? state) : null;
 
+  const members = countryGroups[country.name]?.map(member => member.name);
+
   return (
     <article className={`${forExport ? "" : "animate-in fade-in slide-in-from-bottom-8 duration-700"}`}>
       <div className="text-center mb-10">
@@ -68,6 +71,11 @@ export function CountryCard({ country, forExport = false }: { country: Country; 
         {coveredStates && (
           <p className="text-muted-foreground text-sm mt-3 max-w-xl mx-auto">
             Obejmuje stany: {coveredStates.join(", ")}
+          </p>
+        )}
+        {members && (
+          <p className="text-muted-foreground text-sm mt-3 max-w-xl mx-auto">
+            Obejmuje państwa: {members.join(", ")}
           </p>
         )}
       </div>

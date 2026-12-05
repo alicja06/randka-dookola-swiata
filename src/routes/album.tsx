@@ -9,6 +9,7 @@ import {useAlbumSession} from '@/components/AlbumSession';
 import {MemoryEditor} from '@/components/MemoryEditor';
 import {WorldMap} from '@/components/WorldMap';
 import {geoNames} from '@/data/geo-names';
+import {destinationGeo} from '@/data/country-groups';
 import {Dialog,DialogContent,DialogHeader,DialogTitle} from '@/components/ui/dialog';
 import {loadAlbum,removeMemory,type Memory} from '@/lib/album';
 import {supabase} from '@/integrations/supabase/client';
@@ -94,7 +95,7 @@ function Album() {
                   }, {})
                 ).map(([country, count]) => ({ country, count }))}
                 onSelect={geo => {
-                  const list = album.data?.memories.filter(m => m.country === geo || geoNames[m.country] === geo) ?? [];
+                  const list = album.data?.memories.filter(m => m.country === geo || destinationGeo(m.country, geoNames).includes(geo)) ?? [];
                   if (list.length) setGallery(list);
                 }}
               />

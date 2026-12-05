@@ -65,7 +65,7 @@ export const usStateNamesPl: Record<string, string> = {
   Nevada: "Nevada",
   "New Hampshire": "New Hampshire",
   "New Jersey": "New Jersey",
-  "New Mexico": "Nowa Meksyka",
+  "New Mexico": "Nowy Meksyk",
   "New York": "Nowy Jork",
   "North Carolina": "Karolina Północna",
   "North Dakota": "Dakota Północna",

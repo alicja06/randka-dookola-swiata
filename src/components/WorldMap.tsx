@@ -10,6 +10,7 @@ import {AlbumGlobe} from '@/components/AlbumGlobe';
 import {loadUsStateGeography, loadWorldGeography, type CountryFeature} from '@/lib/world-geography';
 import {geoNames} from '@/data/geo-names';
 import {usStateNames} from '@/data/us-states';
+import {countryGroups, destinationGeo} from '@/data/country-groups';
 
 const WIDTH = 960, HEIGHT = 500;
 type Destination = {country: string; count: number};
@@ -22,7 +23,7 @@ export function WorldMap({destinations, onSelect}: {destinations: Destination[];
   const [selected, setSelected] = useState<string | null>(null);
   const [picker, setPicker] = useState(false);
   const hasStateMemories = destinations.some(item => usStateNames[item.country]);
-  const visited = useMemo(() => new Set(destinations.filter(item => !usStateNames[item.country]).map(item => geoNames[item.country]).filter(Boolean)), [destinations]);
+  const visited = useMemo(() => new Set(destinations.filter(item => !usStateNames[item.country]).flatMap(item => destinationGeo(item.country, geoNames))), [destinations]);
   const stateOwners = useMemo(() => new Map(destinations.flatMap(item => (usStateNames[item.country] ?? []).map(state => [state, item.country] as const))), [destinations]);
   const visitedStates = useMemo(() => new Set(stateOwners.keys()), [stateOwners]);
   const sorted = useMemo(() => [...destinations].sort((a, b) => a.country.localeCompare(b.country, 'pl')), [destinations]);
@@ -34,7 +35,7 @@ export function WorldMap({destinations, onSelect}: {destinations: Destination[];
     geography.then(([countries, states]) => {if (active) {setFeatures(countries); setStateFeatures(states);}}).catch(() => {if (active) setError(true);});
     return () => {active = false;};
   }, [hasStateMemories]);
-  const chosen = sorted.filter(item => item.country === selected || (!usStateNames[item.country] && geoNames[item.country] === selected));
+  const chosen = sorted.filter(item => item.country === selected || (!usStateNames[item.country] && !!selected && destinationGeo(item.country, geoNames).includes(selected)));
   return <>
     <div className="flex items-center justify-between gap-4"><h2 className="text-2xl tracking-normal">Wasz świat</h2><span className="text-sm text-muted-foreground flex items-center gap-2"><MapPin className="size-4"/>{destinations.length}</span></div>
     {features ? <AlbumGlobe features={features} stateFeatures={stateFeatures} visited={visited} visitedStates={visitedStates} onOpen={() => setOpen(true)}/> : error ? <p role="alert" className="py-10">Nie udało się otworzyć mapy. Odśwież album, aby spróbować ponownie.</p> : <div className="h-[340px] sm:h-[400px]" role="status" aria-label="Wczytywanie globusa"/>}
@@ -44,7 +45,7 @@ export function WorldMap({destinations, onSelect}: {destinations: Destination[];
           <DialogTitle className="text-xl tracking-normal">Wasza mapa</DialogTitle>
           <div className="flex items-center gap-2">
             <Popover open={picker} onOpenChange={setPicker}><PopoverTrigger asChild><Button variant="outline" size="sm"><MapPin/>Kraje</Button></PopoverTrigger>
-              <PopoverContent className="country-picker-surface w-72 max-w-[calc(100vw-2rem)] p-0" align="end"><Command className="country-picker-surface"><CommandInput placeholder="Szukaj w Waszym albumie…"/><CommandList><CommandEmpty>Nie znaleziono kraju.</CommandEmpty>{sorted.map(item => <CommandItem key={item.country} value={item.country} onSelect={() => {setSelected(usStateNames[item.country] ? item.country : geoNames[item.country]); setPicker(false);}}>{item.country}<span className="ml-auto text-muted-foreground">{item.count}</span></CommandItem>)}</CommandList></Command></PopoverContent>
+              <PopoverContent className="country-picker-surface w-72 max-w-[calc(100vw-2rem)] p-0" align="end"><Command className="country-picker-surface"><CommandInput placeholder="Szukaj w Waszym albumie…"/><CommandList><CommandEmpty>Nie znaleziono kraju.</CommandEmpty>{sorted.map(item => <CommandItem key={item.country} value={item.country} onSelect={() => {setSelected(usStateNames[item.country] ? item.country : destinationGeo(item.country, geoNames)[0] ?? null); setPicker(false);}}>{item.country}<span className="ml-auto text-muted-foreground">{item.count}</span></CommandItem>)}</CommandList></Command></PopoverContent>
             </Popover>
             <Button variant="ghost" size="icon" title="Zamknij mapę" aria-label="Zamknij mapę" onClick={() => setOpen(false)}><X/></Button>
           </div>
@@ -78,7 +79,7 @@ function FlatMap({features, stateFeatures, visited, stateOwners, selected, onSel
           <svg width={WIDTH} height={HEIGHT} viewBox={`0 0 ${WIDTH} ${HEIGHT}`} aria-label="Mapa krajów z Waszymi wspomnieniami">
             {features.map(country => {
               const name = country.properties.name; const active = visited.has(name);
-              const label = Object.entries(geoNames).filter(([, geo]) => geo === name).map(([polish]) => polish).join(', ');
+              const label = [...Object.entries(geoNames).filter(([, geo]) => geo === name).map(([polish]) => polish), ...Object.values(countryGroups).flat().filter(member => member.geo === name).map(member => member.name)].join(', ');
               return <path key={country.id ?? name} d={path(country) ?? ''} className={active ? 'map-visited cursor-pointer hover:opacity-80' : 'map-land'} strokeWidth={selected === name ? 2 : 0.6} vectorEffect="non-scaling-stroke"
                 role={active ? 'button' : undefined} tabIndex={active ? 0 : undefined} aria-label={active ? `Wybierz kraj: ${label}` : undefined}
                 onClick={active ? () => onSelect(name) : undefined} onKeyDown={active ? event => {if (event.key === 'Enter' || event.key === ' ') {event.preventDefault(); onSelect(name);}} : undefined}><title>{label || name}</title></path>;

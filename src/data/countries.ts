@@ -1204,8 +1204,8 @@ export const countries: Country[] = [
     stereotypes: ["Pupusas i tamales na każdym rogu", "Wszyscy kibicują piłce nożnej i bejsbolowi", "Tropikalny deszcz przychodzi punktualnie co popołudnie"],
     food: ["Pupusas z fasolą, serem i curtido", "Baleadas z tortilla, fasolą i serem", "Gallo pinto z jajkiem i smażonym bananem", "Tamales zawijane w liście bananowca"],
     desserts: ["Tres leches z mlekiem skondensowanym", "Riguas – słodkie placki kukurydziane", "Cassava pudding z kokosem", "Atol de elote – słodki kukurydziany deser na ciepło"],
-    movies: ["Ixcanul", "El camino solo", "La Yuma", "Casa de los babys"],
-    music: ["Rubén Darío – poezja recytowana przy muzyce", "Andy Palacio i muzyka Garifuna", "Los Rabanes i rock Ameryki Środkowej", "Punta z bębnami i maracasami"]
+    movies: ["Ixcanul", "La Yuma", "Casa de los babys"],
+    music: ["Andy Palacio i muzyka Garifuna", "Carlos Mejía Godoy", "Punta z bębnami i maracasami"]
   },
   {
     name: "Małe Antyle – Karaiby anglojęzyczne", region: "Karaiby",
@@ -1213,8 +1213,8 @@ export const countries: Country[] = [
     stereotypes: ["Każdy gra w krykieta i domino", "Rum punch leczy wszystkie zmartwienia", "Czas płynie wyłącznie w rytmie island time"],
     food: ["Oil down – duszone liście dasheen z mlekiem kokosowym", "Green fig and saltfish – zielone banany z solonym dorszem", "Pepperpot z mięsem i kasawą", "Goat water – aromatyczny gulasz kozi"],
     desserts: ["Sugar cake z kokosa i imbiru", "Cassava pone z kokosem i przyprawami", "Black cake z bakaliami moczonymi w rumie", "Antigua black pineapple z limonką"],
-    movies: ["The Skin", "A Hand Full of Dirt", "Pan! Our Music Odyssey", "Derek Walcott: The Fortunate Traveller"],
-    music: ["The Mighty Sparrow", "David Rudder", "Arrow – Hot Hot Hot", "Kassav' i zouk"]
+    movies: ["Pan! Our Music Odyssey", "The Sea Is History – o Dereku Walcotcie", "Island in the Sun"],
+    music: ["Arrow – Hot Hot Hot", "Kevin Lyttle – Turn Me On", "Kassav' i zouk"]
   },
   {
     name: "Trynidad i Tobago", region: "Karaiby",
@@ -1223,7 +1223,7 @@ export const countries: Country[] = [
     food: ["Doubles z ciecierzycą i chutneyem", "Roti z curry z kurczaka lub channa", "Bake and shark z sałatkami i sosami", "Callaloo z dasheen, okrą i mlekiem kokosowym"],
     desserts: ["Pone z manioku, dyni i kokosa", "Kurma – smażone ciasteczka w imbiorowym syropie", "Barfi z mleka w proszku i kardamonem", "Bene cake z sezamu i paneli"],
     movies: ["Bazodee", "Play the Devil", "The Cutlass"],
-    music: ["Mighty Sparrow", "Machel Montano", "David Rudder", "Steelpan – Phase II Pan Groove"]
+    music: ["Mighty Sparrow", "Machel Montano", "Steelpan – Phase II Pan Groove"]
   },
   {
     name: "Bahamy", region: "Karaiby",
@@ -1241,7 +1241,7 @@ export const countries: Country[] = [
     food: ["Pepperpot z kasarepem i mięsem", "Cook-up rice z fasolą, kokosem i kurczakiem", "Roti z curry ziemniaczano-ciecierzycowym", "Pom – surinamska zapiekanka z kurczakiem i taro"],
     desserts: ["Sawine – mleczny deser z wermiszelu i przypraw", "Black cake z rumem i bakaliami", "Cassava pone z kokosem", "Boyo – surinamskie ciasto z rodzynkami i kokosem"],
     movies: ["Wan Pipel", "The Price of Sugar", "Guiana 1838"],
-    music: ["Eddy Grant", "Kaseko z Surinamu", "Lieve Hugo – król kaseko", "Chutney-soca"]
+    music: ["Eddy Grant", "Lieve Hugo – król kaseko", "Chutney-soca"]
   },
   {
     name: "Państwa Zatoki Perskiej", region: "Bliski Wschód",
@@ -1255,7 +1255,7 @@ export const countries: Country[] = [
   {
     name: "Azja Centralna – kultury turkijskie", region: "Azja Centralna",
     traditions: ["Jurta jako gościnny dom i symbol rodziny", "Kok-boru i wyścigi konne na stepie", "Recytowanie eposu Manas i muzyka na komuzie"],
-    stereotypes: ["Wszyscy urodzili się w siodle", "Kumis i beshbarmak pojawiają się przy każdej wizycie", "Jurta stoi na każdej łące"],
+    stereotypes: ["Wszyscy urodzili się w siodle", "Kumys i beszbarmak pojawiają się przy każdej wizycie", "Jurta stoi na każdej łące"],
     food: ["Beshbarmak z cebulą i bulionem", "Kuurdak – smażone mięso z ziemniakami i cebulą", "Plov z jagnięciną i żółtą marchewką", "Manty na parze z jogurtem"],
     desserts: ["Boorsok – smażone poduszeczki z miodem", "Chak-chak z syropem miodowym", "Talkan z masłem i miodem", "Halwa sezamowa"],
     movies: ["Beshkempir – adoptowany syn", "Kurmanjan Datka: królowa gór", "Ayna"],
@@ -1272,7 +1272,7 @@ export const countries: Country[] = [
   },
   {
     name: "Azerbejdżan", region: "Bliski Wschód",
-    traditions: ["Herbata w gruszkowych szklankach armudu z konfiturami", "Novruz z skaczaniem nad ogniem i sadzeniem sameni", "Mugham – improwizowane wieczory poezji i muzyki"],
+    traditions: ["Herbata w gruszkowych szklankach armudu z konfiturami", "Novruz z skakaniem nad ogniem i sadzeniem sameni", "Mugham – improwizowane wieczory poezji i muzyki"],
     stereotypes: ["Herbatę podaje się zawsze, nawet przed pytaniem", "Dywan ma swoje miejsce w każdym domu", "Baku to jednocześnie pustynia, ogień i wieżowce"],
     food: ["Plov z jagnięciną, szafranem i suszonymi owocami", "Qutab z ziołami lub mięsem", "Dolma w liściach winogron", "Dushbara – drobne pierożki w bulionie"],
     desserts: ["Pakhlava z miodem i orzechami", "Shekerbura z nadzieniem migdałowym", "Badambura z cukrem i kardamonem", "Firni – pudding ryżowy z szafranem"],
@@ -1298,7 +1298,7 @@ export const countries: Country[] = [
     music: ["Abu Bakr Salem", "Balqees", "Ayoub Tarish Absi"]
   },
   {
-        name: "Oman", region: "Bliski Wschód",
+    name: "Oman", region: "Bliski Wschód",
     traditions: ["Kahwa z daktylami i wodą różaną na powitanie", "Dhow i tradycja żeglugi oraz szkutnictwa w Sur", "Kadzidło frankincense i perfumowanie domu przed przyjściem gości"],
     stereotypes: ["Wszyscy noszą eleganckie dishdasha i kummę", "Khanjar to codzienny dodatek do stroju", "Pustynia, wadi i fort w każdym krajobrazie"],
     food: ["Shuwa – jagnięcina wolno pieczona w ziemnym piecu", "Majboos z kurczakiem i suszoną limonką", "Mashuai – ryba z ryżem i cytrynowym sosem", "Harees z mięsem i masłem"],
@@ -1313,7 +1313,7 @@ export const countries: Country[] = [
     food: ["Kibbeh z burgulu i mięsem", "Shish taouk z czosnkowym toumem", "Fattet hummus z ciecierzycą, jogurtem i chlebem", "Yalanji – nadziewane liście winogron"],
     desserts: ["Halawet el-jibn z kremem i pistacjami", "Ma'amoul z daktylami", "Muhallabia z wodą różaną", "Barazek z sezamem i pistacjami"],
     movies: ["For Sama", "The Day I Lost My Shadow", "Długa podróż"],
-    music        : ["Fairuz", "Omar Souleyman", "Sabah Fakhri"]
+    music: ["Fairuz", "Omar Souleyman", "Sabah Fakhri"]
   },
   {
     name: "Bhutan", region: "Azja Południowa",
@@ -1356,7 +1356,7 @@ export const countries: Country[] = [
     traditions: ["Arirang – wielkie choreografie i ćwiczenia zbiorowe", "Seollal z sebae, tteokguk i odwiedzinami starszych", "Rytuały pamięci i oficjalne obchody świąt państwowych"],
     stereotypes: ["Wszystko jest idealnie zsynchronizowane", "Metro wygląda jak podziemny pałac", "Korea jest jedna, choć podzielona od pokoleń"],
     food: ["Naengmyeon – zimny makaron gryczany", "Pyongyang-style bulgogi z warzywami", "Kimchi z kapusty i rzodkwi", "Tteokguk – zupa z ciastkami ryżowymi"],
-    desserts: ["Yakgwa – miodowe ciasteczka", "Gangjeong z ryżu i sezamu", "Dasik – herbaciane ciasteczka", "Bingsu z fasolą i owocemi"],
+    desserts: ["Yakgwa – miodowe ciasteczka", "Gangjeong z ryżu i sezamu", "Dasik – herbaciane ciasteczka", "Bingsu z fasolą i owocami"],
     movies: ["A State of Mind", "Under the Sun", "Comrade Kim Goes Flying"],
     music: ["Chór i orkiestra Państwowa – pieśni Arirang", "Pochonbo Electronic Ensemble", "Moranbong Band"]
   },

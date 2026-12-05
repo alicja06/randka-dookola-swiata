@@ -1665,6 +1665,100 @@ export const outfits: Record<string, { woman: string[]; man: string[] }> = {
       "Prosty T-shirt, marynarka, ciemne spodnie",
     ],
   },
+  "Liechtenstein": {
+    woman: ["Wełniany sweter, spódnica midi, botki", "Dirndl lub sukienka w kratkę", "Kurtka puchowa, jeansy, czapka", "Bluzka z haftem, kamizelka, buty trekkingowe"],
+    man: ["Flanelowa koszula, sweter, jeansy", "Kamizelka w stylu alpejskim, chinosy", "Polar, spodnie outdoorowe, buty trekkingowe", "Koszula w kratę, sztruksy, botki"],
+  },
+  "Monako": {
+    woman: ["Biała sukienka midi, perły, szpilki", "Granatowy komplet w marynarskim stylu", "Jedwabna bluzka, spodnie z wysokim stanem", "Mała czarna, okulary przeciwsłoneczne"],
+    man: ["Granatowa marynarka, biała koszula, chinosy", "Polo, lniane spodnie, mokasyny", "Garnitur w jasnym kolorze", "Koszula w paski, szorty, espadryle"],
+  },
+  "San Marino": {
+    woman: ["Bordowa sukienka, złoty naszyjnik", "Lniana bluzka, spódnica midi", "Sweter, jeansy, płaszcz", "Sukienka w drobne kwiaty, sandały"],
+    man: ["Koszula, kamizelka, ciemne spodnie", "Sweter, chinosy, skórzane buty", "Lniana koszula, jasne spodnie", "Marynarka, T-shirt, jeansy"],
+  },
+  "Mołdawia": {
+    woman: ["Biała bluzka z czerwonym haftem", "Bordowa sukienka midi", "Sweter, wełniana spódnica, kozaki", "Kwiecista sukienka, chusta"],
+    man: ["Biała koszula z haftem, ciemne spodnie", "Sweter w kolorze wina, jeansy", "Koszula, kamizelka, skórzane buty", "Lniana koszula, chinosy"],
+  },
+  "Kosowo": {
+    woman: ["Czerwona bluzka, czarna spódnica", "Elegancka czarna sukienka, złote kolczyki", "Sweter, jeansy, botki", "Sukienka midi, skórzany pasek"],
+    man: ["Czarna koszula, ciemne jeansy", "Biała koszula, czarna kamizelka", "Sweter, chinosy, mokasyny", "T-shirt, skórzana kurtka, jeansy"],
+  },
+  "Andora": {
+    woman: ["Kurtka narciarska, legginsy, ciepła czapka", "Gruby sweter, spódnica, kozaki", "Flanelowa koszula, jeansy", "Polar, spodnie outdoorowe"],
+    man: ["Kurtka puchowa, jeansy", "Sweter z golfem, sztruksy", "Polar, spodnie trekkingowe", "Flanelowa koszula, chinosy"],
+  },
+  "Ameryka Środkowa – kultura majańska": {
+    woman: ["Haftowana bluzka, kolorowa spódnica", "Sukienka w intensywnych barwach", "Biały top, spódnica midi, sandały", "Lniany komplet, kolorowa chusta"],
+    man: ["Guayabera, jasne spodnie", "Lniana koszula, chinosy", "Koszula w kolorowe wzory, jeansy", "T-shirt, słomkowy kapelusz"],
+  },
+  "Małe Antyle – Karaiby anglojęzyczne": {
+    woman: ["Kolorowa sukienka maxi", "Top, spódnica w tropikalne wzory", "Lniany komplet, sandały", "Sukienka w kratkę madras"],
+    man: ["Koszula w kwiaty, lniane spodnie", "Polo, szorty, espadryle", "Biała koszula, jasne chinosy", "T-shirt, słomkowy kapelusz"],
+  },
+  "Trynidad i Tobago": {
+    woman: ["Kolorowa sukienka z falbaną", "Top z cekinami, spódnica", "Saree lub tunika z haftem", "Sukienka maxi, duże kolczyki"],
+    man: ["Koszula w jaskrawe wzory, jasne spodnie", "Kurta, chinosy", "Lniana koszula, szorty", "T-shirt w barwach karnawału"],
+  },
+  "Bahamy": {
+    woman: ["Turkusowa sukienka maxi", "Biały top, kolorowa spódnica", "Sukienka w muszle, sandały", "Lniany komplet, kapelusz"],
+    man: ["Koszula w tropikalne wzory, szorty", "Lniana koszula, jasne spodnie", "Polo, chinosy, espadryle", "T-shirt, słomkowy kapelusz"],
+  },
+  "Gujany": {
+    woman: ["Saree lub tunika z haftem", "Kolorowa sukienka midi", "Bluzka kreolska, spódnica", "Lniany komplet, złote bransoletki"],
+    man: ["Kurta, jasne spodnie", "Koszula w kolorowe wzory", "Lniana koszula, chinosy", "T-shirt, lekkie spodnie"],
+  },
+  "Państwa Zatoki Perskiej": {
+    woman: ["Długa abaja lub maxi sukienka", "Kaftan z haftem", "Szeroka tunika, spodnie palazzo", "Długa spódnica, bluzka z długim rękawem"],
+    man: ["Biała dishdasha lub długa koszula", "Lniana koszula, jasne spodnie", "Kurta, chinosy", "Koszula z długim rękawem, mokasyny"],
+  },
+  "Azja Centralna – kultury turkijskie": {
+    woman: ["Haftowana kamizelka, długa sukienka", "Sweter, spódnica midi", "Tunika z wzorem ikat", "Płaszcz, wełniana chusta"],
+    man: ["Kamizelka, koszula, ciemne spodnie", "Sweter, jeansy, filcowy kapelusz", "Koszula z wzorem ikat", "Kurtka, chinosy, botki"],
+  },
+  "Tadżykistan": {
+    woman: ["Sukienka z wzorem ikat", "Tunika, szerokie spodnie", "Długa spódnica, haftowana bluzka", "Kolorowa chusta, sukienka midi"],
+    man: ["Chapan lub długi płaszcz", "Koszula, kamizelka, spodnie", "Sweter, chinosy", "Tunika, jasne spodnie"],
+  },
+  "Azerbejdżan": {
+    woman: ["Bordowa sukienka, złota biżuteria", "Haftowana bluzka, czarna spódnica", "Sweter, spodnie z kantem", "Sukienka z geometrycznym wzorem"],
+    man: ["Ciemna koszula, marynarka", "Sweter, chinosy", "Biała koszula, kamizelka", "Koszula, skórzane buty"],
+  },
+  "Irak": {
+    woman: ["Długa sukienka z haftem", "Tunika, szerokie spodnie", "Kaftan, złote bransoletki", "Bluzka z długim rękawem, spódnica"],
+    man: ["Długa koszula lub dishdasha", "Koszula, ciemne spodnie", "Kurta, chinosy", "Lniana koszula, mokasyny"],
+  },
+  "Jemen": {
+    woman: ["Długa czarna sukienka z haftem", "Kolorowa tunika, spodnie", "Kaftan, srebrna biżuteria", "Maxi spódnica, bluzka"],
+    man: ["Długa koszula, marynarka", "Koszula, spodnie", "Kurta, chusta", "Lniana koszula, jasne spodnie"],
+  },
+  "Oman": {
+    woman: ["Kolorowa tunika, szerokie spodnie", "Kaftan z haftem", "Abaja lub długa sukienka", "Bluzka z długim rękawem, maxi spódnica"],
+    man: ["Biała dishdasha lub długa koszula", "Kurta, jasne spodnie", "Lniana koszula, mokasyny", "Koszula, chinosy"],
+  },
+  "Syria": {
+    woman: ["Sukienka midi z haftem", "Bluzka, spódnica, chusta", "Elegancka sukienka, złote kolczyki", "Sweter, spodnie z kantem"],
+    man: ["Biała koszula, ciemne spodnie", "Kamizelka, koszula", "Sweter, chinosy", "Marynarka, T-shirt"],
+  },
+  "Bhutan": {
+    woman: ["Kira lub długa spódnica, żakiet", "Sukienka midi, haftowana kurtka", "Sweter, długa spódnica", "Kolorowa chusta, płaszcz"],
+    man: ["Gho lub długi szlafrokowy płaszcz", "Koszula, kamizelka, spodnie", "Sweter, chinosy", "Polar, spodnie trekkingowe"],
+  },
+  "Brunei": {
+    woman: ["Baju kurung lub długa tunika", "Sukienka maxi, chusta", "Bluzka z długim rękawem, spódnica", "Kaftan w złote wzory"],
+    man: ["Baju melayu lub koszula z długim rękawem", "Koszula batik, spodnie", "Kurta, chinosy", "Lniana koszula, mokasyny"],
+  },
+  "Mjanma": {
+    woman: ["Longyi lub spódnica wiązana, bluzka", "Sukienka w pastelach", "Lniana bluzka, spódnica midi", "Tunika, sandały"],
+    man: ["Longyi lub spódnica wiązana, koszula", "Lniana koszula, jasne spodnie", "Polo, chinosy", "T-shirt, sandały"],
+  },
+  "Timor Wschodni": {
+    woman: ["Spódnica z tkaniny tais", "Kolorowa sukienka midi", "Biała bluzka, długa spódnica", "Lniany komplet, sandały"],
+    man: ["Koszula, szal tais", "Lniana koszula, spodnie", "Polo, chinosy", "T-shirt, lekkie spodnie"],
+  },
+  "Korea Północna": {
+    woman: ["Hanbok lub długa sukienka", "Bluzka, spódnica midi", "Sweter, spodnie z kantem", "Płaszcz, prosta sukienka"],
+    man: ["Koszula, ciemne spodnie", "Marynarka, biała koszula", "Sweter, chinosy", "Płaszcz, spodnie garniturowe"],
+  },
 };
-
-
