@@ -776,7 +776,7 @@ export const countries: Country[] = [
     music: ["Ralph Stanley", "The Carter Family", "Hazel Dickens"]
   },
   {
-    name: "USA – Kansas City – BBQ i jazz", region: "Ameryka Północna",
+    name: "USA – Kansas City", region: "Ameryka Północna",
     traditions: ["BBQ po obu stronach stanowej granicy Kansas City", "Wieczór jazzowy w historycznej dzielnicy 18th & Vine", "Rodeo i poznawanie historii pogranicza"],
     stereotypes: ["Sos BBQ jest sprawą honoru", "Burnt ends znikają jako pierwsze", "Jazz najlepiej brzmi późnym wieczorem"],
     food: ["Kansas City burnt ends", "Kansas City BBQ ribs", "Toasted ravioli z St. Louis", "Z-Man sandwich z wołowiną i serem"],
